@@ -1666,7 +1666,7 @@ img {
 .cid-vyHqQvkyf4 {
   padding-top: 2rem;
   padding-bottom: 0rem;
-  background-image: url("../../../assets/images/background19.webp");
+  background-image: url("../../../assets/images/background110.webp");
 }
 .cid-vyHqQvkyf4 .mbr-fallback-image.disabled {
   display: none;
@@ -2191,6 +2191,40 @@ img {
 }
 .cid-vzkBFrRlJz .card-text {
   color: #ffffff;
+}
+.cid-vCikeEf1Dd {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-image: url("../../../assets/images/mbr-2-1920x1080.webp");
+}
+.cid-vCikeEf1Dd .mbr-section-subtitle {
+  max-width: 800px;
+  margin: 0 auto 21px auto;
+  letter-spacing: .13em;
+  color: #FF4712;
+  text-align: center;
+}
+.cid-vCikeEf1Dd .mbr-section-title {
+  max-width: 800px;
+  margin: 0 auto 26.5px auto;
+  color: #FAFAFA;
+}
+.cid-vCikeEf1Dd .mbr-section-btn {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.cid-vCikeEf1Dd .btn {
+  height: 55px;
+  min-width: 170px;
+  box-shadow: none;
+  margin-top: 0;
+}
+.cid-vCikeEf1Dd .btn:hover {
+  box-shadow: none;
+}
+.cid-vCikeEf1Dd .mbr-section-title,
+.cid-vCikeEf1Dd .mbr-section-btn {
+  text-align: center;
 }
 .cid-vyuTH9KVkF {
   padding-top: 3rem;
