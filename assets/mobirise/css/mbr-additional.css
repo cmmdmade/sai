@@ -1666,7 +1666,7 @@ img {
 .cid-vyHqQvkyf4 {
   padding-top: 2rem;
   padding-bottom: 0rem;
-  background-image: url("../../../assets/images/background10.webp");
+  background-image: url("../../../assets/images/background11.webp");
 }
 .cid-vyHqQvkyf4 .mbr-fallback-image.disabled {
   display: none;
@@ -9210,7 +9210,7 @@ img {
   height: 10px;
   min-width: 10px;
   border-radius: 100%;
-  background-color: #d63614;
+  background-color: #c75423;
 }
 .cid-vCiuKVn4vW .label-wrapper .label-wrap .mbr-label {
   margin-bottom: 0;
@@ -9252,10 +9252,15 @@ img {
   color: #686868;
 }
 .cid-vCiuKVn4vW .mbr-section-title {
-  color: #080a10;
+  color: #d7d7d7;
 }
 .cid-vCiuKVn4vW .mbr-text {
   color: #686868;
+}
+.cid-vCiuKVn4vW .mbr-text,
+.cid-vCiuKVn4vW .mbr-section-btn,
+.cid-vCiuKVn4vW .text-wrapper {
+  color: #d7d7d7;
 }
 .cid-vCiuzWkzx4 {
   padding-top: 3rem;
