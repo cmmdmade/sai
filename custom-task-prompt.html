@@ -23,11 +23,18 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i&display=swap"></noscript>
   <link rel="preload" href="https://fonts.googleapis.com/css?family=Roboto+Mono:100,200,300,400,500,600,700,100i,200i,300i,400i,500i,600i,700i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono:100,200,300,400,500,600,700,100i,200i,300i,400i,500i,600i,700i&display=swap"></noscript>
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=F2ersL"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=F2ersL" type="text/css">
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=qD52Ob"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=qD52Ob" type="text/css">
 
   
   
   <style>
+/* ============================================================
+   Neutral3rd - From My Wildest Dreams
+   Page-level styles for the .n3-fmwd block. Paste inside a
+   <style> element in Page Settings > Code Editor > Inside <head>.
+   Version 2, 27 November 2026.
+   ============================================================ */
+
 .n3-fmwd {
   --fmwd-paper: #141414;
   --fmwd-ink: #f8f7f5;
@@ -245,6 +252,25 @@
 }
 .n3-fmwd .fmwd-price-title { font-size: clamp(1.33rem, 3vw, 2.7rem); font-weight: 850; letter-spacing: -.035em; line-height: 1.1; }
 .n3-fmwd .fmwd-price-right .fmwd-cta { margin-top: clamp(15px, 2.1vw, 28px); }
+/* Policy strip across the full price block. Added 27 November 2026: as a third
+   child of the two-column grid it dropped under the left column and squeezed
+   the block, so it now spans both columns. */
+.n3-fmwd .fmwd-policy {
+  grid-column: 1 / -1;
+  margin-top: clamp(18px, 2.6vw, 34px);
+  padding-top: clamp(14px, 2vw, 26px);
+  border-top: 1px solid #b4b1ad;
+}
+.n3-fmwd .fmwd-policy-title {
+  margin: 0 0 .5em;
+  font-size: clamp(1rem, 2.08vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+.n3-fmwd .fmwd-policy-list { margin: 0 0 .7em; padding-left: 1.15em; }
+.n3-fmwd .fmwd-policy-list li { margin: 0 0 .35em; font-size: clamp(.9rem, 1.7vw, 1.25rem); line-height: 1.3; }
+.n3-fmwd .fmwd-policy-link { margin: 0; font-size: clamp(.9rem, 1.7vw, 1.25rem); }
+.n3-fmwd .fmwd-policy a { color: inherit; text-decoration: underline; }
 .n3-fmwd .fmwd-intake { display: none; margin-top: 1rem; padding: .85rem 1rem; border: 1px solid #b4b1ad; border-radius: .35rem; background: var(--fmwd-paper); }
 .n3-fmwd .fmwd-intake:target { display: block; }
 @media (max-width: 767px) {
@@ -322,7 +348,10 @@
     </nav>
 </section>
 
-<div id="custom-html-5c"><section aria-labelledby="n3-fmwd-title">
+<div id="custom-html-5c"><!-- Neutral3rd From My Wildest Dreams block markup, version 2, 27 November 2026.
+     Paste into the custom HTML block, replacing its current contents.
+     Styles belong in the page head; the end-of-body code is the small image guard. -->
+<section aria-labelledby="n3-fmwd-title">
   <div class="n3-fmwd">
     <svg class="fmwd-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
       <defs>
@@ -475,29 +504,30 @@
         <div class="fmwd-price-left">
           <h2 class="fmwd-kicker">Founding Client Offer</h2>
           <strong class="fmwd-price-amount">$450</strong>
-          <p class="fmwd-item-text">One-time. Founding-client price $350 for the first three clients, applied automatically at checkout.</p><br>
-          <p class="fmwd-item-menu">The fee is paid before the full questions. There is no cash refund once paid. If your task turns out not to be one prompt's worth of work, the whole fee becomes credit toward a different task, valid for 12 months. See Terms section 7.</p>
+          <p class="fmwd-item-text">One-time. Founding-client price $350 while the code remains available, applied automatically at checkout.</p><br>
+          <p class="fmwd-item-menu">The fee is paid before the full questions. There is no cash refund once paid, apart from the two cases in sections 7.10 and 7.11. If your task turns out not to be one prompt's worth of work, the whole fee becomes credit toward a different task, valid for 12 months. See Terms section 7.</p>
         </div>
         <div class="fmwd-price-right">
           <p class="fmwd-price-title">One task. One private session.<br>Tools you can keep.</p>
-          <p class="fmwd-item-text">I check your brief within one business day of your answers. That check is what confirms the task is one prompt's worth of work, and your booking link arrives after it.</p>
+          <p class="fmwd-item-text">I check your brief within one business day of your answers. That check is what confirms the task is one prompt's worth of work, and your booking link arrives after it. The booking page shows the studio's real open times: Tuesday to Friday, 9:30 am, 12:00 pm or 2:30 pm Eastern, at least three business days after your answers.</p>
           <a class="fmwd-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSeHDQQb4q4fmVC_eg4_b4X6cjwPmIw_ViTqfpTr_8GJ4Gj2tw/viewform">Start Your Project</a><br><br>
 <p>Start with the short form. It asks for your contact details, one sentence about the task, and your agreement to the terms. It costs nothing and takes about a minute, and the payment link follows by email.</p>
         </div>
-         <div> 
-<p class="fmwd-item-menu" style="padding-top:20px;">Payment, refunds and credit</p>
-<ul class="fmwd-item-menu">
+         <div class="fmwd-policy">
+<p class="fmwd-policy-title">Payment, refunds and credit</p>
+<ul class="fmwd-policy-list">
     <li>The fee is paid before the full questions. An unpaid request closes after three days.</li>
-    <li>I check your brief within one business day. The booking link follows the check.</li>
-    <li>No cash refund once paid. If the task is not one prompt's worth, the fee becomes credit, valid for 12 months.</li>
-    <li>If the prompt does not match the agreed brief, tell me within seven days and I will correct it at no charge. Read the full terms, section 7 at neutral3rd.space/terms.</li>
+    <li>I check your brief within one business day of your answers. The booking link follows the check, never before it.</li>
+    <li>The booking page shows Tuesday to Friday, 9:30 am, 12:00 pm or 2:30 pm Eastern, at least three business days after your answers. You may move the session once at no charge with two business days' notice.</li>
+    <li>No cash refund once paid, apart from the two cases in sections 7.10 and 7.11. If the task is not one prompt's worth, the fee becomes credit toward a different task, valid for 12 months.</li>
+    <li>If the prompt does not match the agreed brief, tell me within seven days and I will correct it at no charge.</li>
 </ul>
+<p class="fmwd-policy-link">Read the full terms, <a href="https://neutral3rd.space/terms">section 7</a>, and the <a href="https://neutral3rd.space/privacy">Privacy Policy</a>.</p>
           </div>
       </div>    
       </div>      
   </div>
-</section>
-</div>
+</section></div>
 
 <section data-bs-version="5.1" class="footer01 impactm5 cid-vAkxbStNJy" once="footers" id="footer01-5b">
 
@@ -589,6 +619,9 @@
   <script src="assets/theme/js/script.js"></script>
   
   
+  <!-- Neutral3rd From My Wildest Dreams body code, version 2, 27 November 2026.
+     Paste into Page Settings > Code Editor > End of BODY.
+     This is the image guard only; it carries no page behaviour. -->
   <style>
 /* Neutral3rd: Basic Image Protection */
 img {
@@ -618,7 +651,7 @@ img {
 })();
 </script>
  <div id="scrollToTop" class="scrollToTop mbr-arrow-up"><a style="text-align: center;"><i class="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up"></i></a></div>
-  
-<script>"use strict";if("loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.src=e.dataset.src;if(e.getAttribute("style")){e.setAttribute("data-temp-style",e.getAttribute("style"))};if(e.getAttribute("data-aspectratio")){e.style.paddingTop=100*e.getAttribute("data-aspectratio")+"%";e.style.height=0;}e.onload=function(){if(e.getAttribute("data-temp-style")){e.setAttribute("style", e.getAttribute("data-temp-style"))}else{e.removeAttribute("style")};e.removeAttribute("data-temp-style")}})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.1.2/lazysizes.min.js";document.body.appendChild(e)}</script>
+  <script>"use strict";if("loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.src=e.dataset.src;if(e.getAttribute("style")){e.setAttribute("data-temp-style",e.getAttribute("style"))};if(e.getAttribute("data-aspectratio")){e.style.paddingTop=100*e.getAttribute("data-aspectratio")+"%";e.style.height=0;}e.onload=function(){if(e.getAttribute("data-temp-style")){e.setAttribute("style", e.getAttribute("data-temp-style"))}else{e.removeAttribute("style")};e.removeAttribute("data-temp-style")}})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.1.2/lazysizes.min.js";document.body.appendChild(e)}</script>
+
 </body>
 </html>
