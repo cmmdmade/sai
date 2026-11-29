@@ -7516,6 +7516,85 @@ img {
 .cid-vA8TDtYH0a .content-wrap {
   min-height: 130px;
 }
+#custom-html-5e {
+  /* Neutral3rd - Fast. Good. Cheap. - page styles, version 4, 29 November 2026.
+   Plain CSS only. No variables, no calc, no slash shorthand, so the block CSS
+   panel cannot fail to compile it. Every rule is scoped to #n3-fgc-v2. */
+  /* ------------------------------------------------- typography --- */
+}
+#custom-html-5e #n3-fgc-v2 {
+  background-color: #202426;
+  background-image: radial-gradient(ellipse at 85% 4%, rgba(199, 84, 35, 0.17) 0%, rgba(199, 84, 35, 0) 38%), repeating-linear-gradient(120deg, rgba(255, 255, 255, 0) 0px, rgba(255, 255, 255, 0) 80px, rgba(255, 255, 255, 0.018) 81px, rgba(255, 255, 255, 0.018) 82px);
+  color: #f8f8f6;
+  padding: 80px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+  isolation: isolate;
+}
+#custom-html-5e #n3-fgc-v2 * {
+  box-sizing: border-box;
+}
+#custom-html-5e #n3-fgc-v2 .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+#custom-html-5e #n3-fgc-v2 .mbr-fonts-style {
+  font-family: inherit;
+}
+#custom-html-5e #n3-fgc-v2 .mbr-section-btn {
+  margin: 0;
+  font-size: inherit;
+}
+#custom-html-5e #n3-fgc-v2 .btn {
+  margin: 0;
+}
+#custom-html-5e #n3-fgc-v2 .mbr-section-btn .btn {
+  border-radius: 5px !important;
+  font-weight: 700 !important;
+}
+#custom-html-5e #n3-fgc-v2 .mbr-section-btn .btn:hover,
+#custom-html-5e #n3-fgc-v2 .mbr-section-btn .btn:focus {
+  transform: none;
+}
+#custom-html-5e #n3-fgc-v2 .form-control {
+  height: auto;
+  line-height: inherit;
+  border-radius: 5px !important;
+}
+#custom-html-5e #n3-fgc-v2 textarea.form-control {
+  line-height: inherit !important;
+}
+#custom-html-5e #n3-fgc-v2 .form-control:hover,
+#custom-html-5e #n3-fgc-v2 .form-control:focus {
+  border-color: #b8bfc2 !important;
+  box-shadow: none;
+}
+#custom-html-5e #n3-fgc-v2 .n3-eyebrow {
+  color: #ee9b73;
+  letter-spacing: .19em;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: inherit;
+  text-transform: uppercase;
+}
+#custom-html-5e #n3-fgc-v2 h1 {
+  font-size: 90px;
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  margin: 12px 0;
+}
+#custom-html-5e #n3-fgc-v2 h2 {
+  font-size: 42px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+#custom-html-5e #n3-fgc-v2 h3 {
+  font-size: 21px;
+  line-height: 1.25;
+  margin: 0 0 12px;
+}
 .cid-vA8TDuKXjP {
   padding-top: 3rem;
   padding-bottom: 3rem;
