@@ -8,13 +8,13 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:image:src" content="assets/images/fast-good-cheap-meta.png">
   <meta property="og:image" content="assets/images/fast-good-cheap-meta.png">
-  <meta name="twitter:title" content="Fast, Good &amp; Cheap - One-Off Specialist Services | Neutral3rd Emerging Tech Development Studio">
+  <meta name="twitter:title" content="Fast. Good. Cheap. - One-Off Specialist Services | Neutral3rd Emerging Tech Development Studio">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
   <link rel="shortcut icon" href="assets/images/white20and20orange20n320logo-128x128.png" type="image/x-icon">
   <meta name="description" content="Choose one-off curriculum, presentation, product copy and video script services from Neutral3rd. Compare priority, standard and streamlined packages.">
   
   
-  <title>Fast, Good & Cheap - One-Off Specialist Services | Neutral3rd Emerging Tech Development Studio</title>
+  <title>Fast. Good. Cheap. - One-Off Specialist Services | Neutral3rd Emerging Tech Development Studio</title>
   <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/dropdown/css/style.css">
   <link rel="stylesheet" href="assets/socicon/css/styles.css">
@@ -23,17 +23,11 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i&display=swap"></noscript>
   <link rel="preload" href="https://fonts.googleapis.com/css?family=Roboto+Mono:100,200,300,400,500,600,700,100i,200i,300i,400i,500i,600i,700i&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono:100,200,300,400,500,600,700,100i,200i,300i,400i,500i,600i,700i&display=swap"></noscript>
-  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=V7LSMM"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=V7LSMM" type="text/css">
+  <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css?v=xhEAMI"><link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css?v=xhEAMI" type="text/css">
 
   
   
-  <!-- Neutral3rd Fast. Good. Cheap. page styles.
-     Paste into Page Settings > Code Editor > Inside <head>, replacing any
-     earlier Fast. Good. Cheap. CSS in that box.
-     Do not put this in the block CSS tab.
--->
-<style>
-/* ============================================================
+  /* ============================================================
    Neutral3rd - Fast. Good. Cheap.
    Page-level styles for the #n3-fgc-v2 block, written in Mobirise's
    own conventions: mbr-section, container, the Bootstrap row and
@@ -655,7 +649,115 @@ img {
   #n3-fgc-v2 .n3-detail { min-height: 0; }
 }
 
-</style>
+/* ---------------------------------- policies and next steps --- */
+
+/* Added 27 November 2026, with Terms section 8 and the booking step.
+   The strip sits above the form and repeats the three rules a client most
+   often asks about: what the From price buys, revisions, and credit. */
+
+#n3-fgc-v2 .n3-policy {
+  margin: 24px 0 0;
+  padding: 20px 22px;
+  border: 1px solid #6b5550;
+  border-left: 4px solid var(--n3-orange);
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2d3032, #302923);
+}
+
+#n3-fgc-v2 .n3-policy h3 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+
+#n3-fgc-v2 .n3-policy ul {
+  margin: 0 0 10px;
+  padding-left: 18px;
+}
+
+#n3-fgc-v2 .n3-policy li {
+  margin: 0 0 7px;
+  color: #e2e5e6;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+#n3-fgc-v2 .n3-policy li:last-child { margin-bottom: 0; }
+
+#n3-fgc-v2 .n3-policy .n3-legal { margin: 0; }
+
+#n3-fgc-v2 .n3-policy a {
+  color: #ffb28e;
+  text-decoration: underline;
+}
+
+/* The three steps between payment and the project call. Added 27 November
+   2026 so the schedule is visible before anyone pays, not only in the email
+   that arrives afterwards. */
+#n3-fgc-v2 .n3-after {
+  margin: 24px 0 0;
+  padding: 20px 22px;
+  border: 1px solid #5d666a;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+#n3-fgc-v2 .n3-after h3 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+
+#n3-fgc-v2 .n3-after ol {
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+  counter-reset: n3-after;
+}
+
+#n3-fgc-v2 .n3-after li {
+  position: relative;
+  margin: 0 0 10px;
+  padding-left: 34px;
+  color: #e2e5e6;
+  font-size: 13px;
+  line-height: 1.55;
+  counter-increment: n3-after;
+}
+
+#n3-fgc-v2 .n3-after li:last-child { margin-bottom: 0; }
+
+#n3-fgc-v2 .n3-after li::before {
+  content: counter(n3-after);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #ee8957;
+  border-radius: 50%;
+  color: #ffb28e;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 20px;
+  text-align: center;
+}
+
+#n3-fgc-v2 .n3-after .n3-legal { margin: 0; }
+
+#n3-fgc-v2 .n3-turnaround-note {
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  #n3-fgc-v2 .n3-policy,
+  #n3-fgc-v2 .n3-after { padding: 16px 17px; }
+}
 
 <meta name="theme-color" content="#f9f6e0">
 <link rel="manifest" href="manifest.json">
@@ -711,7 +813,10 @@ img {
     </nav>
 </section>
 
-<div id="custom-html-5e"><section id="n3-fgc-v2" class="mbr-section" aria-label="Neutral3rd one-off digital services">
+<div id="custom-html-5e"><!-- Neutral3rd Fast. Good. Cheap. block markup, version 3, 27 November 2026.
+     Paste into the custom HTML block, replacing its current contents.
+     Styles belong in the page head; the page script belongs at the end of BODY. -->
+<section id="n3-fgc-v2" class="mbr-section" aria-label="Neutral3rd one-off digital services">
  <div class="container">
 
   <header class="n3-hero">
@@ -738,6 +843,7 @@ img {
    <div class="n3-eyebrow mbr-section-subtitle mbr-fonts-style">Browse the studio</div>
    <h2 class="mbr-section-subtitle mbr-fonts-style display-5">Choose the job you need finished.</h2>
    <p class="n3-muted mbr-fonts-style">Select a service and compare its three options. FAST + GOOD is a custom build. GOOD + CHEAP runs the studio’s ready-made workflow for that service. CHEAP + FAST is a single pass at a smaller scope, with no revision round. No AI video or image generation is included.</p>
+   <p class="n3-turnaround-note n3-muted mbr-fonts-style">Turnaround is counted in business days from the day the last required material arrives and we confirm your start date in writing. Each card shows the window for the tradeoff you select.</p>
 
    <div class="n3-toolbar">
     <input id="n3-fgc-search" type="search" placeholder="Search services or deliverables" aria-label="Search services">
@@ -758,7 +864,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $349</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $199</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 8 modules, lesson objectives, exercises, resource list and one revision</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 8 modules, lesson objectives, exercises, resource list and one revision</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -774,7 +880,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $229</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $129</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 25 slides of copy, speaker notes, examples, two quiz questions and one revision; no rendered slide design</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 25 slides of copy, speaker notes, examples, two quiz questions and one revision; no rendered slide design</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -790,7 +896,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $229</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $129</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 20 questions, answer rationale, scoring rubric, learning-objective map and one revision; no hosted quiz</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 20 questions, answer rationale, scoring rubric, learning-objective map and one revision; no hosted quiz</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -806,7 +912,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $399</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $229</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 40 slide-by-slide scripts, transitions, Q&amp;A prompts and one revision</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 40 slide-by-slide scripts, transitions, Q&amp;A prompts and one revision</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -822,7 +928,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $189</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $109</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: One 8–12 minute script, 3 titles, description, chapters and one revision; no thumbnail or video</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: One 8–12 minute script, 3 titles, description, chapters and one revision; no thumbnail or video</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -838,7 +944,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $329</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $189</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: One 5–8 minute script, visual cues, objection handling, CTA and one revision</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: One 5–8 minute script, visual cues, objection handling, CTA and one revision</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -854,7 +960,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $219</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $119</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 3 headlines, About rewrite, 2 experience summaries, keyword map and one revision; no banner graphics</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 3 headlines, About rewrite, 2 experience summaries, keyword map and one revision; no banner graphics</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -870,7 +976,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $149</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $79</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 4 bio lengths, first/third-person variants, 400-word About narrative and revision</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 4 bio lengths, first/third-person variants, 400-word About narrative and revision</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -886,7 +992,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $299</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $169</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 20 products, supplied-fact checks, SEO fields, CSV-ready copy and one revision; no images</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 20 products, supplied-fact checks, SEO fields, CSV-ready copy and one revision; no images</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -902,7 +1008,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $299</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $169</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 12 slides of copy, storyline, speaker notes and one revision; no visual deck production</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 12 slides of copy, storyline, speaker notes and one revision; no visual deck production</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -918,7 +1024,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $399</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $229</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 8 supplied posts, edited 20–35 page-equivalent manuscript, intro and one revision; no designed PDF</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: Up to 8 supplied posts, edited 20–35 page-equivalent manuscript, intro and one revision; no designed PDF</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -934,7 +1040,7 @@ img {
 <button type="button" class="n3-choice" data-tier="gc" aria-pressed="true"><span>GOOD + CHEAP</span><strong>From $189</strong></button>
 <button type="button" class="n3-choice" data-tier="fc" aria-pressed="false"><span>CHEAP + FAST</span><strong>From $109</strong></button>
 </div>
-<div class="n3-detail"><b class="n3-days">3–14 business days (estimated)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 4 emails, subject lines, preview text, timing, segmentation notes and one revision</div></div>
+<div class="n3-detail"><b class="n3-days">7–14 business days (Good + Cheap)</b><div class="n3-tradeoff-line">NOT FAST · Full scope from the ready-made studio workflow and one revision round.</div><div class="n3-included">Included: 4 emails, subject lines, preview text, timing, segmentation notes and one revision</div></div>
 <button class="n3-btn n3-request btn display-4" type="button">Request this service</button>
 </article>
 </div>
@@ -948,8 +1054,30 @@ img {
    <div class="n3-eyebrow mbr-section-subtitle mbr-fonts-style">Project intake</div>
    <h2 class="mbr-section-subtitle mbr-fonts-style display-5">Tell us what you need.</h2>
    <p class="n3-muted mbr-fonts-style">Choose a service above, or pick one here. Not sure which one? Send a general inquiry. We check your request, send the payment link for the service and tradeoff you chose, and confirm any difference in scope before work starts. Nothing is charged on this page.</p>
+   <div class="n3-after">
+    <h3>What happens after you pay</h3>
+    <ol>
+     <li><strong>Only the questions your request did not answer.</strong> You get one page for the rest, with space to explain anything the form did not cover.</li>
+     <li><strong>Send the files the job needs, or say there are none.</strong> Logos, images, documents and links all go on that page. Every file request has an "I do not have this file" option, so a missing logo never holds up the job.</li>
+     <li><strong>Book your 30-minute project call.</strong> Tuesday to Friday, 9:30 am, 12:00 pm or 2:30 pm Eastern. The first open time is at least three business days after your answers and files arrive, so I have time to read the brief before we speak.</li>
+    </ol>
+    <p class="n3-legal">The call is included. The turnaround starts when I confirm your start date in writing, whether or not you book.</p>
+   </div>
+
+   <div class="n3-policy">
+    <h3>Payment, revisions and refunds</h3>
+    <ul>
+     <li>The From price is a booking payment for the scope listed for your tradeoff. Any difference is quoted and approved before work starts.</li>
+     <li>Fast + Good and Good + Cheap include one revision round. Cheap + Fast includes none. Clear errors against the brief are corrected free on every tier within seven days.</li>
+     <li>Before work starts, cancel for a full refund or credit. After work starts, the fee becomes credit toward another service, valid for 12 months.</li>
+    </ul>
+    <p class="n3-legal mbr-fonts-style">Read the full terms, <a href="https://neutral3rd.space/terms">section 8</a>, and the <a href="https://neutral3rd.space/privacy">Privacy Policy</a>.</p>
+   </div>
 
    <div class="n3-intake">
+    <!-- Keep this address if you edit the existing Apps Script deployment and
+         publish a new version: the /exec address does not change. Replace it
+         only if you create a brand-new deployment. -->
     <form id="n3-fgc-form" method="post" action="https://script.google.com/macros/s/AKfycbycuy5_qpPcLEDh8BOmrgg9xaVx8o2U5p8np8UINAPNNxOXKABsqDvs8jcGYKZKTYprMQ/exec" accept-charset="UTF-8">
      <input type="hidden" name="form" value="fgc">
      <input type="hidden" name="page" id="n3-fgc-page" value="">
@@ -1011,7 +1139,7 @@ img {
 
      <button type="submit" class="n3-btn btn display-4" id="n3-fgc-send">Send project request</button>
      <p class="n3-status" id="n3-fgc-status" role="status" aria-live="polite"></p>
-     <p class="n3-legal mbr-fonts-style">Your details are stored in a private Drive folder and pipeline sheet, used only to quote and deliver this job. See the <a href="https://neutral3rd.space/privacy">privacy policy</a>. Nothing is charged on this page. If you chose a service, the secure Stripe link for that service and tradeoff arrives by email.</p>
+     <p class="n3-legal mbr-fonts-style">Your details are stored in a private Drive folder and pipeline sheet, used only to quote and deliver this job. See the <a href="https://neutral3rd.space/terms">Terms (section 8)</a> and the <a href="https://neutral3rd.space/privacy">Privacy Policy</a>. Nothing is charged on this page. If you chose a service, the secure Stripe link for that service and tradeoff arrives by email.</p>
      <noscript><p class="n3-legal mbr-fonts-style">This form needs JavaScript. You can email <a href="mailto:renee.leach@neutral3rd.space">renee.leach@neutral3rd.space</a> with the service, the tradeoff and your project details instead.</p></noscript>
     </form>
    </div>
@@ -1020,8 +1148,7 @@ img {
  </div>
 
 
-</section>
-</div>
+</section></div>
 
 <section data-bs-version="5.1" class="footer01 impactm5 cid-vA8TDuKXjP" once="footers" id="footer01-4n">
 
@@ -1166,15 +1293,18 @@ img {
   root.dataset.n3Initialized = 'true';
 
   var TIERS = [
-    { key: 'fg', id: 'fast_good',  name: 'FAST + GOOD',  note: 'Priority, full scope' },
-    { key: 'gc', id: 'good_cheap', name: 'GOOD + CHEAP', note: 'Full scope, flexible timing' },
-    { key: 'fc', id: 'cheap_fast', name: 'CHEAP + FAST', note: 'Quick, limited depth' }
+    { key: 'fg', id: 'fast_good',  name: 'FAST + GOOD',  note: 'Priority, full scope, one revision' },
+    { key: 'gc', id: 'good_cheap', name: 'GOOD + CHEAP', note: 'Standard queue, full scope, one revision' },
+    { key: 'fc', id: 'cheap_fast', name: 'CHEAP + FAST', note: 'Quick, smaller scope, no revision' }
   ];
 
+  /* Turnaround per tradeoff, from Terms section 8.4. Counted from the day the
+     last required material arrives and the start date is confirmed in writing,
+     not from the request or the payment. */
   var DAYS = {
-    fg: { days: '2\u20134 business days (estimated)', detail: 'NOT CHEAP \u00b7 Full scope, priority scheduling and deeper refinement.' },
-    gc: { days: '3\u201314 business days (estimated)', detail: 'NOT FAST \u00b7 Full scope, thoughtful refinement and flexible scheduling.' },
-    fc: { days: '2\u20134 business days (estimated)', detail: 'NOT FULL-SERVICE GOOD \u00b7 Template-led basics, limited depth and minimal revisions.' }
+    fg: { days: '3\u20135 business days (Fast + Good)', detail: 'NOT CHEAP \u00b7 Custom build, priority scheduling and deeper refinement.' },
+    gc: { days: '7\u201314 business days (Good + Cheap)', detail: 'NOT FAST \u00b7 Full scope from the ready-made studio workflow and one revision round.' },
+    fc: { days: '2\u20134 business days (Cheap + Fast)', detail: 'NOT FULL-SERVICE GOOD \u00b7 One pass at the smaller scope, minimal customisation and no revision round.' }
   };
 
   var cards = Array.prototype.slice.call(root.querySelectorAll('.n3-card'));
@@ -1452,7 +1582,7 @@ img {
 })();
 </script>
  <div id="scrollToTop" class="scrollToTop mbr-arrow-up"><a style="text-align: center;"><i class="mbr-arrow-up-icon mbr-arrow-up-icon-cm cm-icon cm-icon-smallarrow-up"></i></a></div>
-  <script>"use strict";if("loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.src=e.dataset.src;if(e.getAttribute("style")){e.setAttribute("data-temp-style",e.getAttribute("style"))};if(e.getAttribute("data-aspectratio")){e.style.paddingTop=100*e.getAttribute("data-aspectratio")+"%";e.style.height=0;}e.onload=function(){if(e.getAttribute("data-temp-style")){e.setAttribute("style", e.getAttribute("data-temp-style"))}else{e.removeAttribute("style")};e.removeAttribute("data-temp-style")}})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.1.2/lazysizes.min.js";document.body.appendChild(e)}</script>
-
+  
+<script>"use strict";if("loading"in HTMLImageElement.prototype){document.querySelectorAll('img[loading="lazy"]').forEach(e=>{e.src=e.dataset.src;if(e.getAttribute("style")){e.setAttribute("data-temp-style",e.getAttribute("style"))};if(e.getAttribute("data-aspectratio")){e.style.paddingTop=100*e.getAttribute("data-aspectratio")+"%";e.style.height=0;}e.onload=function(){if(e.getAttribute("data-temp-style")){e.setAttribute("style", e.getAttribute("data-temp-style"))}else{e.removeAttribute("style")};e.removeAttribute("data-temp-style")}})}else{const e=document.createElement("script");e.src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.1.2/lazysizes.min.js";document.body.appendChild(e)}</script>
 </body>
 </html>
