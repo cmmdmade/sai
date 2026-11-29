@@ -67,7 +67,7 @@
     "uniqCompNum": 223,
     "versionPublish": "6.3.0",
     "screenshot": "screenshot.png",
-    "publishChangesOnly": true,
+    "publishChangesOnly": false,
     "usedWebp": true,
     "cssOptimize": true,
     "lazyLoad": true,
