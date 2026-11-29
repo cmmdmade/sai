@@ -1,6 +1,6 @@
 {
   "settings": {
-    "currentPage": "index.html",
+    "currentPage": "ai-transforms-business.html",
     "theme": {
       "name": "fabm5",
       "title": "FabM5",
@@ -64,7 +64,7 @@
       }
     ],
     "imageResize": true,
-    "uniqCompNum": 222,
+    "uniqCompNum": 223,
     "versionPublish": "6.3.0",
     "screenshot": "screenshot.png",
     "publishChangesOnly": true,
@@ -9865,6 +9865,23 @@
           "_global": false,
           "_once": false,
           "_params": {}
+        },
+        {
+          "_customTemplate": true,
+          "_afterNavbarItem": false,
+          "_customHTML": "<!-- Type valid HTML here -->\n\n<div pursuit_id=\"a41b9bcd76e0680dd32cc30b26c1a2a0\" style=\"display:none;\"></div><br> [JS_CODE_0]",
+          "_customCSS": "/* Type valid CSS here */\n\ndiv {\n  padding: 80px 0;\n  color: #141414;\n  text-align: center;\n}\np {\n  font-size: 60px;\n  color: #777;\n}",
+          "alias": "code-editor",
+          "_tags": [
+            "Extension"
+          ],
+          "_name": "pro.custom-html",
+          "_sourceTheme": "fabm5",
+          "_anchor": "custom-html-66",
+          "_PHPplaceholders": [],
+          "_JSplaceholders": [
+            "<script src=\"https://pursueapp.in/lists/user/forms/a41b9bcd76e0680dd32cc30b26c1a2a0/form.js\"></script>"
+          ]
         },
         {
           "alias": false,
