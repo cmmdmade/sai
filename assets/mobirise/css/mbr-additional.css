@@ -1666,7 +1666,7 @@ img {
 .cid-vyHqQvkyf4 {
   padding-top: 2rem;
   padding-bottom: 0rem;
-  background-image: url("../../../assets/images/background11.webp");
+  background-image: url("../../../assets/images/background12.webp");
 }
 .cid-vyHqQvkyf4 .mbr-fallback-image.disabled {
   display: none;
@@ -9405,6 +9405,15 @@ img {
 }
 .cid-vCEaBBcJAQ .mbr-text {
   color: #F9F6E0;
+}
+.cid-vCEaBBcJAQ .ecourse-registration-btn {
+  cursor: pointer;
+  font-family: inherit;
+  text-decoration: none;
+}
+.cid-vCEaBBcJAQ .ecourse-registration-btn:focus-visible {
+  outline: 2px solid #c75423;
+  outline-offset: 4px;
 }
 .cid-vCiuzWkzx4 {
   padding-top: 3rem;
