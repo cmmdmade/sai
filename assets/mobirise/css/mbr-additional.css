@@ -1666,7 +1666,7 @@ img {
 .cid-vyHqQvkyf4 {
   padding-top: 2rem;
   padding-bottom: 0rem;
-  background-image: url("../../../assets/images/background10.webp");
+  background-image: url("../../../assets/images/background11.webp");
 }
 .cid-vyHqQvkyf4 .mbr-fallback-image.disabled {
   display: none;
@@ -9302,15 +9302,28 @@ img {
 .cid-vCiuKVn4vW .title-wrapper .mbr-section-title {
   margin-bottom: 0;
 }
-.cid-vCiuKVn4vW .text-wrapper .mbr-text {
-  display: inline-block;
-  width: 80%;
-  margin-bottom: 0;
+.cid-vCiuKVn4vW .text-wrapper {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
 }
-@media (max-width: 992px) {
-  .cid-vCiuKVn4vW .text-wrapper .mbr-text {
-    width: 100%;
-  }
+.cid-vCiuKVn4vW .text-wrapper .mbr-text {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+.cid-vCiuKVn4vW .presentation-row {
+  margin-left: 0;
+  margin-right: 0;
+}
+.cid-vCiuKVn4vW .presentation-row .presentation-column {
+  padding-left: 0;
+  padding-right: 0;
 }
 .cid-vCiuKVn4vW .mbr-section-btn {
   margin-top: 10px;
@@ -9323,9 +9336,10 @@ img {
 .cid-vCiuKVn4vW .card-box {
   position: relative;
   z-index: 1;
+  width: 100%;
 }
 .cid-vCiuKVn4vW .card-box .mbr-figure {
-  margin-right: -1px;
+  margin-right: 0;
 }
 .cid-vCiuKVn4vW .mbr-label {
   color: #686868;
