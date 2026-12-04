@@ -82,9 +82,9 @@
     "pwa-switcher": true,
     "PWA": {
       "enabled": true,
-      "name": "Neutral3rd Emerging Technologies Development Studio",
-      "icon": "@PROJECT_PATH@/assets/images/bold20n320geometric20logo-512x512.png",
-      "themeColor": "#f9f6e0"
+      "name": "Neutral3rd Emerging Tech Development Studio",
+      "icon": "@PROJECT_PATH@/assets/images/n320logo20on20pure20black-512x512.png",
+      "themeColor": "#141414"
     },
     "robotsText": "User-agent: *\nDisallow: /cgi-bin\n"
   },
