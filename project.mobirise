@@ -1,6 +1,6 @@
 {
   "settings": {
-    "currentPage": "page10.html",
+    "currentPage": "orchestrai.html",
     "theme": {
       "name": "fabm5",
       "title": "FabM5",
@@ -2278,7 +2278,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "3"
+        "order": "4"
       },
       "components": [
         {
@@ -3289,7 +3289,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "4"
+        "order": "5"
       },
       "components": [
         {
@@ -4300,7 +4300,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "5"
+        "order": "6"
       },
       "components": [
         {
@@ -8110,7 +8110,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "6"
+        "order": "7"
       },
       "components": [
         {
@@ -9121,7 +9121,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "7"
+        "order": "8"
       },
       "components": [
         {
@@ -10301,7 +10301,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "8"
+        "order": "9"
       },
       "components": [
         {
@@ -11225,16 +11225,16 @@
         }
       ]
     },
-    "page10.html": {
+    "orchestrai.html": {
       "settings": {
-        "title": "Page 10",
-        "meta_descr": "Learn how Neutral3rd collects, uses, protects, and manages personal information across its website, AI-powered solutions, digital products, and services.",
+        "title": "OrchestrAI | AI-Powered Business Management by Neutral3rd",
+        "meta_descr": "Discover OrchestrAI, an AI-powered business management solution in development for independent beauty and wellness professionals. Join the early access list.",
         "header_custom": "<meta name=\"robots\" content=\"noindex, nofollow\">\n\n<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;500;600;700&amp;display=swap\">",
         "footer_custom": "<style>\n/* Neutral3rd: Basic Image Protection */\nimg {\n  -webkit-user-drag: none;\n  user-drag: none;\n  -webkit-touch-callout: none;\n}\n</style>\n\n<script>\n(function () {\n  \"use strict\";\n\n  // Prevent the image-specific right-click menu.\n  document.addEventListener(\"contextmenu\", function (event) {\n    if (event.target.closest(\"img, picture\")) {\n      event.preventDefault();\n    }\n  });\n\n  // Prevent dragging images onto the desktop.\n  document.addEventListener(\"dragstart\", function (event) {\n    if (event.target.closest(\"img, picture\")) {\n      event.preventDefault();\n    }\n  });\n})();\n</script>",
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "9"
+        "order": "3"
       },
       "components": [
         {
