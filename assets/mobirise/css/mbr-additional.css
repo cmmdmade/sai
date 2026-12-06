@@ -11037,11 +11037,45 @@ img {
   min-height: 130px;
 }
 #custom-html-6k {
-  /* OrchestrAI | Mobirise Custom HTML block stylesheet */
-  /* Adjust height to fit the actual hosted form and its confirmation state. */
-  /* OPTIONAL MASK: Change display:none to display:block ONLY after verifying
-   the badge is bottom-right, the mask covers no form controls, and branding
-   removal is permitted. This is a visual overlay, not iframe DOM editing. */
+  /* ==========================================
+   ORCHESTRAI | NEUTRAL3RD
+   Mobirise 6.3.0 Custom HTML Block
+   Version 03 - Mail Velocity Mask Enabled
+   ========================================== */
+  /* DEVELOPMENT STATUS */
+  /* MAIN HERO */
+  /* EARLY ACCESS CTA */
+  /* BLUEPRINT ARTWORK */
+  /* THREE PRODUCT PILLARS */
+  /* GENERAL CONTENT SECTIONS */
+  /* TARGET INDUSTRIES */
+  /* EARLY ACCESS REGISTRY */
+  /* REGISTRATION FORM CONTAINER */
+  /* ==========================================
+   MAIL VELOCITY EMBEDDED FORM
+   ========================================== */
+  /* Adjust height if the hosted form requires
+   additional space for its confirmation state. */
+  /* ==========================================
+   MAIL VELOCITY BRANDING MASK
+   UPDATED - ENABLED
+
+   Visually conceals the floating blue
+   Velocity Apps button.
+
+   Adjust width and height if necessary.
+   Confirm branding removal is permitted
+   and no registration controls are covered.
+   ========================================== */
+  /* REGISTRATION PRIVACY TEXT */
+  /* NEUTRAL3RD PROJECT SIGNATURE */
+  /* ==========================================
+   TABLET RESPONSIVENESS
+   ========================================== */
+  /* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+  /* END ORCHESTRAI STYLESHEET */
 }
 #custom-html-6k .n3-oa {
   position: relative;
@@ -11137,8 +11171,8 @@ img {
 #custom-html-6k .n3-oa .n3-oa-cta {
   display: inline-block;
   border: 1px solid #c75423;
-  color: #f7f6f2!important;
-  text-decoration: none!important;
+  color: #f7f6f2 !important;
+  text-decoration: none !important;
   font-size: 12px;
   letter-spacing: 1.4px;
   padding: 14px 18px;
@@ -11167,6 +11201,7 @@ img {
   padding: 30px 0;
 }
 #custom-html-6k .n3-oa .n3-oa-pillars strong {
+  font-family: Inter, sans-serif;
   font-size: 19px;
   display: block;
   margin-top: 10px;
@@ -11229,6 +11264,7 @@ img {
   stroke-linejoin: round;
 }
 #custom-html-6k .n3-oa .n3-oa-industry strong {
+  font-family: Inter, sans-serif;
   font-size: 16px;
   line-height: 1.4;
   font-weight: 500;
@@ -11302,13 +11338,14 @@ img {
   background: #15191c;
 }
 #custom-html-6k .n3-oa .n3-oa-velocity-mask {
-  display: none;
+  display: block !important;
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 170px;
-  height: 56px;
-  background: #15191c;
+  width: 190px;
+  height: 65px;
+  background-color: #15191c;
+  z-index: 20;
   pointer-events: none;
 }
 #custom-html-6k .n3-oa .n3-oa-privacy {
@@ -11327,12 +11364,12 @@ img {
   align-items: center;
 }
 #custom-html-6k .n3-oa .n3-oa-footer a {
-  color: #ddd!important;
-  text-decoration: none!important;
+  color: #ddd !important;
+  text-decoration: none !important;
   font-size: 13px;
 }
 #custom-html-6k .n3-oa .n3-oa-footer a:hover {
-  color: #df835b!important;
+  color: #df835b !important;
 }
 @media (max-width: 991px) {
   #custom-html-6k .n3-oa {
@@ -11412,10 +11449,6 @@ img {
     flex-direction: column;
     align-items: flex-start;
   }
-}
-#custom-html-6k .n3-oa .n3-oa-pillars strong,
-#custom-html-6k .n3-oa .n3-oa-industry strong {
-  font-family: Inter, sans-serif;
 }
 .cid-vCS8FJNcLp {
   padding-top: 3rem;
