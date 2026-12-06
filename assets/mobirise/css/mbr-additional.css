@@ -11037,45 +11037,10 @@ img {
   min-height: 130px;
 }
 #custom-html-6k {
-  /* ==========================================
-   ORCHESTRAI | NEUTRAL3RD
-   Mobirise 6.3.0 Custom HTML Block
-   Version 03 - Mail Velocity Mask Enabled
-   ========================================== */
-  /* DEVELOPMENT STATUS */
-  /* MAIN HERO */
-  /* EARLY ACCESS CTA */
-  /* BLUEPRINT ARTWORK */
-  /* THREE PRODUCT PILLARS */
-  /* GENERAL CONTENT SECTIONS */
-  /* TARGET INDUSTRIES */
-  /* EARLY ACCESS REGISTRY */
-  /* REGISTRATION FORM CONTAINER */
-  /* ==========================================
-   MAIL VELOCITY EMBEDDED FORM
-   ========================================== */
-  /* Adjust height if the hosted form requires
-   additional space for its confirmation state. */
-  /* ==========================================
-   MAIL VELOCITY BRANDING MASK
-   UPDATED - ENABLED
-
-   Visually conceals the floating blue
-   Velocity Apps button.
-
-   Adjust width and height if necessary.
-   Confirm branding removal is permitted
-   and no registration controls are covered.
-   ========================================== */
-  /* REGISTRATION PRIVACY TEXT */
-  /* NEUTRAL3RD PROJECT SIGNATURE */
-  /* ==========================================
-   TABLET RESPONSIVENESS
-   ========================================== */
-  /* ==========================================
-   MOBILE RESPONSIVENESS
-   ========================================== */
-  /* END ORCHESTRAI STYLESHEET */
+  /* OrchestrAI | Mobirise Custom HTML block stylesheet */
+  /* Adjust height to fit the actual hosted form and its confirmation state. */
+  /* MAIL VELOCITY BRANDING MASK */
+  /* N3 branding panel: embedded logo, no external asset needed */
 }
 #custom-html-6k .n3-oa {
   position: relative;
@@ -11171,8 +11136,8 @@ img {
 #custom-html-6k .n3-oa .n3-oa-cta {
   display: inline-block;
   border: 1px solid #c75423;
-  color: #f7f6f2 !important;
-  text-decoration: none !important;
+  color: #f7f6f2!important;
+  text-decoration: none!important;
   font-size: 12px;
   letter-spacing: 1.4px;
   padding: 14px 18px;
@@ -11201,7 +11166,6 @@ img {
   padding: 30px 0;
 }
 #custom-html-6k .n3-oa .n3-oa-pillars strong {
-  font-family: Inter, sans-serif;
   font-size: 19px;
   display: block;
   margin-top: 10px;
@@ -11264,7 +11228,6 @@ img {
   stroke-linejoin: round;
 }
 #custom-html-6k .n3-oa .n3-oa-industry strong {
-  font-family: Inter, sans-serif;
   font-size: 16px;
   line-height: 1.4;
   font-weight: 500;
@@ -11342,9 +11305,14 @@ img {
   position: absolute;
   right: 0;
   bottom: 0;
-  width: 190px;
-  height: 65px;
-  background-color: #15191c;
+  width: 215px;
+  max-width: 100%;
+  height: 95px;
+  background-color: #000000;
+  background-image: url("data:image/webp;base64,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");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: auto 72px;
   z-index: 20;
   pointer-events: none;
 }
@@ -11364,12 +11332,12 @@ img {
   align-items: center;
 }
 #custom-html-6k .n3-oa .n3-oa-footer a {
-  color: #ddd !important;
-  text-decoration: none !important;
+  color: #ddd!important;
+  text-decoration: none!important;
   font-size: 13px;
 }
 #custom-html-6k .n3-oa .n3-oa-footer a:hover {
-  color: #df835b !important;
+  color: #df835b!important;
 }
 @media (max-width: 991px) {
   #custom-html-6k .n3-oa {
@@ -11449,6 +11417,10 @@ img {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+#custom-html-6k .n3-oa .n3-oa-pillars strong,
+#custom-html-6k .n3-oa .n3-oa-industry strong {
+  font-family: Inter, sans-serif;
 }
 .cid-vCS8FJNcLp {
   padding-top: 3rem;
