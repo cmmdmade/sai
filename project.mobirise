@@ -1,6 +1,6 @@
 {
   "settings": {
-    "currentPage": "index.html",
+    "currentPage": "page10.html",
     "theme": {
       "name": "fabm5",
       "title": "FabM5",
@@ -64,7 +64,7 @@
       }
     ],
     "imageResize": true,
-    "uniqCompNum": 233,
+    "uniqCompNum": 237,
     "versionPublish": "6.3.0",
     "screenshot": "screenshot.png",
     "publishChangesOnly": true,
@@ -5311,7 +5311,7 @@
         "html_before": "",
         "socialSharingUrl": "",
         "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
-        "order": "9"
+        "order": "10"
       },
       "components": [
         {
@@ -11218,6 +11218,939 @@
           "_JSplaceholders": [],
           "_cid": "vCHnwpHBCd",
           "_anchor": "footer01-6b",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "footers",
+          "_params": {}
+        }
+      ]
+    },
+    "page10.html": {
+      "settings": {
+        "title": "Page 10",
+        "meta_descr": "Learn how Neutral3rd collects, uses, protects, and manages personal information across its website, AI-powered solutions, digital products, and services.",
+        "header_custom": "<meta name=\"robots\" content=\"noindex, nofollow\">",
+        "footer_custom": "<style>\n/* Neutral3rd: Basic Image Protection */\nimg {\n  -webkit-user-drag: none;\n  user-drag: none;\n  -webkit-touch-callout: none;\n}\n</style>\n\n<script>\n(function () {\n  \"use strict\";\n\n  // Prevent the image-specific right-click menu.\n  document.addEventListener(\"contextmenu\", function (event) {\n    if (event.target.closest(\"img, picture\")) {\n      event.preventDefault();\n    }\n  });\n\n  // Prevent dragging images onto the desktop.\n  document.addEventListener(\"dragstart\", function (event) {\n    if (event.target.closest(\"img, picture\")) {\n      event.preventDefault();\n    }\n  });\n})();\n</script>",
+        "html_before": "",
+        "socialSharingUrl": "",
+        "meta_image": "@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png",
+        "order": "9"
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@sticky)": {
+              ".navbar-dropdown": {
+                "position": "relative !important"
+              },
+              "& when (@transparent)": {
+                ".navbar-dropdown": {
+                  "position": "absolute !important"
+                }
+              }
+            },
+            "& when (@sticky)": {
+              "z-index": "1000",
+              "width": "100%",
+              "& when not (@transparent)": {
+                "position": "relative",
+                "min-height": "110px"
+              },
+              "nav.navbar": {
+                "position": "fixed"
+              }
+            },
+            "& when (@fullWidth)": {
+              ".container-fluid": {
+                "padding-left": "108px",
+                "padding-right": "108px",
+                "@media (max-width: 1440px)": {
+                  "padding-left": "64px",
+                  "padding-right": "64px"
+                },
+                "@media (max-width: 992px)": {
+                  "padding-left": "16px",
+                  "padding-right": "16px"
+                }
+              }
+            },
+            ".dropdown-item:before": {
+              "font-family": "Moririse2 !important",
+              "content": "\"\\e966\"",
+              "display": "inline-block",
+              "width": "0",
+              "position": "absolute",
+              "left": "1rem",
+              "top": "0.5rem",
+              "margin-right": "0.5rem",
+              "line-height": "1",
+              "font-size": "inherit",
+              "vertical-align": "middle",
+              "text-align": "center",
+              "overflow": "hidden",
+              "transform": "scale(0, 1)",
+              "transition": "all 0.25s ease-in-out"
+            },
+            ".dropdown-menu": {
+              "padding": "0",
+              "border-radius": "4px",
+              "box-shadow": "0 1px 3px 0 rgba(0, 0, 0, 0.1)"
+            },
+            ".dropdown-item": {
+              "border": "2px solid @borderColor",
+              "background": "@menuBgColor !important",
+              "color": "@primaryColor !important",
+              "&:hover, &:focus": {
+                "background": "@menuBgColor !important",
+                "color": "@primaryColor !important"
+              },
+              "&:hover span": {
+                "color": "white"
+              },
+              "&:first-child": {
+                "border-top-left-radius": "4px",
+                "border-top-right-radius": "4px"
+              },
+              "&:last-child": {
+                "border-bottom-left-radius": "4px",
+                "border-bottom-right-radius": "4px"
+              }
+            },
+            ".nav-dropdown .link": {
+              "padding": "0 0.3em !important",
+              "margin": "0.667em 1em !important"
+            },
+            ".nav-dropdown .link.dropdown-toggle::after": {
+              "margin-left": "0.5rem",
+              "margin-top": "0.2rem"
+            },
+            ".nav-link": {
+              "position": "relative"
+            },
+            ".container": {
+              "display": "flex",
+              "margin": "0 auto",
+              "& when not (@collapsed)": {
+                "@media (min-width: 992px)": {
+                  "flex-wrap": "nowrap"
+                }
+              },
+              "max-width": "1600px"
+            },
+            ".iconfont-wrapper": {
+              "color": "@iconsColor !important",
+              "font-size": "1.5rem",
+              "transition": "all 0.3s ease-in-out",
+              "&:hover": {
+                "color": "@activeColor !important"
+              }
+            },
+            ".dropdown-menu, .navbar.opened": {
+              "background": "@menuBgColor !important"
+            },
+            ".nav-item:focus, .nav-link:focus": {
+              "outline": "none"
+            },
+            ".dropdown .dropdown-menu .dropdown-item": {
+              "width": "auto",
+              "transition": "all 0.25s ease-in-out",
+              "&::after": {
+                "right": "1.6rem"
+              },
+              ".mbr-iconfont": {
+                "margin-right": "0.5rem",
+                "vertical-align": "sub",
+                "&:before": {
+                  "display": "inline-block",
+                  "transform": "scale(1, 1)",
+                  "transition": "all 0.25s ease-in-out"
+                }
+              }
+            },
+            ".collapsed": {
+              ".dropdown-menu .dropdown-item:before": {
+                "display": "none"
+              },
+              ".dropdown .dropdown-menu .dropdown-item": {
+                "padding": "0.235em 1.5em 0.235em 1.5em !important",
+                "transition": "none",
+                "margin": "0 !important"
+              }
+            },
+            ".navbar": {
+              "min-height": "110px",
+              "transition": "all 0.3s",
+              "border-bottom": "1px solid transparent",
+              "&:not(.navbar-short)": {},
+              "& when not (@transparent)": {
+                "box-shadow": "0 1px 3px 0 rgba(0, 0, 0, 0.1)",
+                "background": "@menuBgColor"
+              },
+              "& when (@transparent)": {
+                "background": "rgba(red(@menuBgColor), green(@menuBgColor), blue(@menuBgColor), @opacity)"
+              },
+              "&.opened": {
+                "transition": "all 0.3s"
+              },
+              ".dropdown-item": {
+                "padding": "0.5rem 3.2rem 0.5rem 1.8rem",
+                "border-radius": "0"
+              },
+              ".navbar-logo img": {
+                "width": "auto",
+                "border-radius": "6px !important"
+              },
+              ".navbar-collapse": {
+                "justify-content": "flex-end",
+                "z-index": "1"
+              },
+              "&.collapsed": {
+                "justify-content": "center",
+                ".nav-item .nav-link::before": {
+                  "display": "none"
+                },
+                "&.opened": {
+                  ".dropdown-menu": {
+                    "top": "0"
+                  },
+                  "@media (min-width: 992px)": {
+                    "&:not(.navbar-short) .navbar-collapse when (@showLogo)": {
+                      "max-height": "~\"calc(98.5vh - @{logoSize}rem)\""
+                    }
+                  }
+                },
+                ".dropdown-menu": {
+                  ".dropdown-submenu": {
+                    "left": "0 !important"
+                  },
+                  ".dropdown-item:after": {
+                    "right": "auto"
+                  },
+                  ".dropdown-toggle[data-toggle=\"dropdown-submenu\"]:after": {
+                    "margin-left": "0.5rem",
+                    "margin-top": "0.2rem",
+                    "border-top": "0.35em solid",
+                    "border-right": "0.35em solid transparent",
+                    "border-left": "0.35em solid transparent",
+                    "border-bottom": "0",
+                    "top": "41%"
+                  }
+                },
+                "ul.navbar-nav": {
+                  "li": {
+                    "margin": "auto"
+                  }
+                },
+                ".dropdown-menu .dropdown-item": {
+                  "padding": "0.25rem 1.5rem",
+                  "text-align": "center"
+                },
+                ".icons-menu": {
+                  "padding-left": "0",
+                  "padding-right": "0",
+                  "padding-top": "0.5rem",
+                  "padding-bottom": "0.5rem"
+                }
+              },
+              "@media (max-width: 991px)": {
+                ".nav-item .nav-link::before": {
+                  "display": "none"
+                },
+                "&.opened": {
+                  ".dropdown-menu": {
+                    "top": "0"
+                  }
+                },
+                ".dropdown-menu": {
+                  ".dropdown-submenu": {
+                    "left": "0 !important"
+                  },
+                  ".dropdown-item:after": {
+                    "right": "auto"
+                  },
+                  ".dropdown-toggle[data-toggle=\"dropdown-submenu\"]:after": {
+                    "margin-left": "0.5rem",
+                    "margin-top": "0.2rem",
+                    "border-top": "0.35em solid",
+                    "border-right": "0.35em solid transparent",
+                    "border-left": "0.35em solid transparent",
+                    "border-bottom": "0",
+                    "top": "40%"
+                  }
+                },
+                ".navbar-logo": {
+                  "img": {
+                    "height": "3rem !important"
+                  }
+                },
+                "ul.navbar-nav": {
+                  "li": {
+                    "margin": "auto"
+                  }
+                },
+                ".dropdown-menu .dropdown-item": {
+                  "padding": "0.25rem 1.5rem !important",
+                  "text-align": "center"
+                },
+                ".navbar-brand": {
+                  "flex-shrink": "initial",
+                  "flex-basis": "auto",
+                  "word-break": "break-word",
+                  "padding-right": "0.5rem",
+                  "max-width": "80%"
+                },
+                ".navbar-toggler": {
+                  "flex-basis": "auto"
+                },
+                ".icons-menu": {
+                  "padding-left": "0",
+                  "padding-top": "0.5rem",
+                  "padding-bottom": "0.5rem"
+                }
+              },
+              "&.navbar-short": {
+                "min-height": "96px",
+                ".navbar-brand": {
+                  "min-height": "96px"
+                }
+              },
+              "padding": "0 !important",
+              "border-radius": "0 !important",
+              "border": "none !important",
+              "box-shadow": "none !important"
+            },
+            ".navbar-brand": {
+              "min-height": "96px",
+              "flex-shrink": "0",
+              "align-items": "center",
+              "margin-right": "0",
+              "padding": "10px 0",
+              "transition": "all 0.3s",
+              "word-break": "break-word !important",
+              "z-index": "1",
+              ".navbar-caption": {
+                "line-height": "inherit !important",
+                "font-weight": "400",
+                "&:hover, &:focus": {
+                  "color": "@activeColor !important"
+                }
+              },
+              ".navbar-logo a": {
+                "outline": "none"
+              },
+              "word-wrap": "break-word !important",
+              "white-space": "normal"
+            },
+            ".navbar.opened": {
+              ".navbar-brand": {
+                ".navbar-caption": {
+                  "&:hover, &:focus": {
+                    "color": "@activeColor !important"
+                  }
+                }
+              }
+            },
+            ".dropdown-item.active, .dropdown-item:active": {
+              "background-color": "transparent"
+            },
+            ".navbar-expand-lg .navbar-nav .nav-link": {
+              "padding": "0"
+            },
+            ".nav-dropdown .link.dropdown-toggle": {
+              "margin-right": "1.667em",
+              "&[aria-expanded=\"true\"]": {
+                "margin-right": "0",
+                "padding": "0.667em 1.667em"
+              }
+            },
+            ".navbar.navbar-expand-lg .dropdown": {
+              ".dropdown-menu": {
+                "background": "@menuBgColor",
+                "top": "3rem",
+                "border-radius": "0",
+                "@media (max-width: 992px)": {
+                  "top": "0"
+                },
+                ".dropdown-submenu": {
+                  "margin": "0",
+                  "left": "100%",
+                  "top": "0",
+                  "border-left": "1px solid transparent"
+                }
+              }
+            },
+            ".navbar .dropdown.open > .dropdown-menu": {
+              "display": "block"
+            },
+            "ul.navbar-nav": {
+              "flex-wrap": "wrap",
+              "@media (min-width: 991px)": {
+                "padding": "0",
+                "background-color": "transparent",
+                "border": "2px solid @borderColor",
+                "& when (@collapsed)": {
+                  "border-radius": "0 !important"
+                }
+              }
+            },
+            ".navbar-buttons": {
+              "text-align": "center",
+              ".btn": {
+                "white-space": "nowrap",
+                "margin-right": "0",
+                "padding": "22px 32px",
+                "min-height": "auto",
+                ".mbr-iconfont": {
+                  "width": "32px",
+                  "height": "32px",
+                  "min-width": "32px",
+                  "font-size": "16px",
+                  "margin-left": "32px",
+                  "margin-right": "-20px"
+                },
+                "@media (max-width: 575px)": {
+                  "width": "auto !important"
+                }
+              }
+            },
+            "button.navbar-toggler": {
+              "outline": "none",
+              "width": "50px",
+              "height": "50px",
+              "cursor": "pointer",
+              "transition": "all 0.2s",
+              "position": "relative",
+              "align-self": "center",
+              "border-radius": "100%",
+              "background-color": "@menuBgColor !important",
+              "border": "none !important",
+              "box-shadow": "none !important",
+              ".hamburger span": {
+                "position": "absolute",
+                "right": "0",
+                "width": "20px",
+                "height": "2px",
+                "border-right": "5px",
+                "background-color": "@hamburgerColor",
+                "&:nth-child(1)": {
+                  "top": "18px",
+                  "left": "15px",
+                  "transition": "all 0.2s"
+                },
+                "&:nth-child(2)": {
+                  "left": "15px",
+                  "top": "24px",
+                  "transition": "all 0.15s"
+                },
+                "&:nth-child(3)": {
+                  "left": "15px",
+                  "top": "24px",
+                  "transition": "all 0.15s"
+                },
+                "&:nth-child(4)": {
+                  "left": "15px",
+                  "top": "30px",
+                  "transition": "all 0.2s"
+                }
+              }
+            },
+            "nav.opened .hamburger span": {
+              "&:nth-child(1)": {
+                "top": "8px",
+                "width": "0",
+                "opacity": "0",
+                "right": "50%",
+                "transition": "all 0.2s"
+              },
+              "&:nth-child(2)": {
+                "transform": "rotate(45deg)",
+                "transition": "all 0.25s"
+              },
+              "&:nth-child(3)": {
+                "transform": "rotate(-45deg)",
+                "transition": "all 0.25s"
+              },
+              "&:nth-child(4)": {
+                "top": "8px",
+                "width": "0",
+                "opacity": "0",
+                "right": "50%",
+                "transition": "all 0.2s"
+              }
+            },
+            ".navbar-dropdown": {
+              "padding": "0 1rem",
+              "& when (@sticky)": {
+                "position": "fixed"
+              }
+            },
+            "a.nav-link": {
+              "display": "flex",
+              "align-items": "center",
+              "justify-content": "center"
+            },
+            ".icons-menu": {
+              "flex-wrap": "nowrap",
+              "display": "flex",
+              "justify-content": "center",
+              "padding-left": "1rem",
+              "padding-right": "1rem",
+              "padding-top": "0.3rem",
+              "text-align": "center"
+            },
+            "@media screen and (~'-ms-high-contrast: active'), (~'-ms-high-contrast: none')": {
+              ".navbar": {
+                "height": "70px",
+                "&.opened": {
+                  "height": "auto"
+                }
+              },
+              ".nav-item .nav-link:hover::before": {
+                "width": "175%",
+                "max-width": "calc(100% ~\"+\" 2rem)",
+                "left": "-1rem"
+              }
+            },
+            ".navbar-nav": {
+              "margin": "0 auto",
+              "& when not (@showButtons)": {
+                "justify-content": "flex-end",
+                "margin": "0"
+              }
+            },
+            ".nav-item": {
+              "padding": "0",
+              "margin": "0",
+              ".nav-link": {
+                "padding": "24px 32px !important",
+                "margin": "0 !important",
+                "transition": "all 0.3s ease-in-out",
+                "font-weight": "400",
+                "&::after": {
+                  "color": "@activeColor !important",
+                  "transform": "rotate(0)",
+                  "transition": ".3s"
+                },
+                "&:hover": {
+                  "background-color": "transparent",
+                  "color": "@activeColor !important"
+                }
+              },
+              ".nav-link.show": {
+                "&::after": {
+                  "transform": "rotate(180deg)"
+                }
+              },
+              ".dropdown-menu": {
+                "background-color": "transparent !important",
+                "&:hover": {
+                  "background-color": "transparent !important"
+                },
+                ".dropdown-item": {
+                  "color": "@primaryColor !important",
+                  "&:hover": {
+                    "color": "@activeColor !important"
+                  }
+                }
+              }
+            },
+            "& when (@collapsed)": {
+              ".navbar": {
+                "justify-content": "flex-start !important"
+              },
+              ".navbar.opened": {
+                "min-height": "100vh !important",
+                "justify-content": "flex-start !important"
+              },
+              ".navbar-collapse": {
+                "padding": "20px 0 5rem",
+                ".navbar-nav": {
+                  "width": "100%",
+                  "margin-bottom": "40px"
+                },
+                ".nav-item": {
+                  "width": "100%",
+                  "margin": "0",
+                  "&:not(:first-child)": {
+                    "border-top": "1px solid hsla(0, 0%, 100%, 0.2)"
+                  },
+                  ".nav-link": {
+                    "padding": "14px !important",
+                    "justify-content": "center"
+                  }
+                }
+              }
+            },
+            "@media (max-width: 991px)": {
+              ".navbar": {
+                "justify-content": "flex-start !important"
+              },
+              ".navbar.opened": {
+                "min-height": "100vh !important",
+                "flex-direction": "column !important",
+                "justify-content": "flex-start !important"
+              },
+              ".navbar-collapse": {
+                "padding": "20px 0 3rem",
+                ".navbar-nav": {
+                  "width": "100%",
+                  "margin-bottom": "24px"
+                },
+                ".nav-item": {
+                  "width": "100%",
+                  "margin": "0",
+                  "&:not(:first-child)": {
+                    "border-top": "1px solid hsla(0, 0%, 100%, 0.2)"
+                  },
+                  ".nav-link": {
+                    "padding": "14px !important",
+                    "justify-content": "center"
+                  }
+                }
+              }
+            },
+            ".content-wrap": {
+              "min-height": "130px"
+            }
+          },
+          "_name": "menu01",
+          "_sourceTheme": "glancem5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"menu menu01 glancem5\" group=\"Menu\" plugins=\"DropDown, TouchSwipe\" always-top global once=\"menu\" not-draggable position-absolute>\n    <mbr-parameters>\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"range\" title=\"Logo Size\" inline name=\"logoSize\" min=\"3\" max=\"8\" step=\"0.1\" value=\"8\" condition=\"showLogo\">\n        <input type=\"checkbox\" title=\"Brand Name\" name=\"showBrand\">\n        <input type=\"checkbox\" title=\"Menu Items\" name=\"showItems\" checked>\n        <input type=\"color\" title=\"Active Color\" name=\"activeColor\" value=\"#c75423\" condition=\"showItems\">\n        <input type=\"color\" title=\"Border Color\" name=\"borderColor\" value=\"#ffffff\" condition=\"showItems\">\n        <input type=\"checkbox\" title=\"Icons\" name=\"showIcons\">\n        <select title=\"Amount\" name=\"iconsAmount\" condition=\"showIcons\">\n            <option value=\"1\">1</option>\n            <option value=\"2\" selected>2</option>\n            <option value=\"3\">3</option>\n            <option value=\"4\">4</option>\n        </select>\n        <input type=\"color\" title=\"Icons Color\" name=\"iconsColor\" value=\"#ffffff\" condition=\"showIcons\">\n        <input type=\"checkbox\" title=\"Button\" name=\"showButtons\" checked>\n        <header>Styles</header>\n        <input type=\"checkbox\" title=\"Sticky\" name=\"sticky\">\n        <input type=\"checkbox\" title=\"Collapsed\" name=\"collapsed\">\n        <input type=\"checkbox\" title=\"Transparent\" name=\"transparent\">\n        <input type=\"range\" title=\"Opacity\" name=\"opacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.5\" condition=\"transparent\">\n        <input type=\"color\" title=\"Color\" name=\"menuBgColor\" value=\"#101012\">\n        <input type=\"color\" title=\"Hamburger\" name=\"hamburgerColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <nav class=\"navbar navbar-dropdown\" mbr-class=\"{'navbar-fixed-top':sticky,\n                     'navbar-expand-lg':!collapsed,\n                     'collapsed':collapsed}\">\n        <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\" class=\"content-wrap\">\n            <div class=\"navbar-brand\">\n                <span mbr-if=\"showLogo\" class=\"navbar-logo\">\n                    <a href=\"https://neutral3rd.space\">\n                        <img src=\"@PROJECT_PATH@/assets/images/white20and20orange20n320logo-1206x1206.png\" alt=\"Neutral3rd Emerging Tech Development Studio\" mbr-style=\"{'height': logoSize + 'rem'}\">\n                    </a>\n                </span>\n                <span mbr-if=\"showBrand\" mbr-buttons mbr-theme-style=\"display-5\" class=\"navbar-caption-wrap\" data-toolbar=\"-mbrBtnMove,-mbrBtnAdd,-mbrBtnRemove,-iconFont\"><a class=\"navbar-caption text-info\" data-app-selector=\".navbar-caption\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">GlanceM5</a></span>\n            </div>\n            <button class=\"navbar-toggler\" type=\"button\" data-toggle=\"collapse\" data-bs-toggle=\"collapse\" data-target=\"#navbarSupportedContent\" data-bs-target=\"#navbarSupportedContent\" aria-controls=\"navbarNavAltMarkup\" aria-expanded=\"false\" aria-label=\"Toggle navigation\" mbr-if=\"showItems || showIcons || showButtons\">\n                <div class=\"hamburger\">\n                    <span></span>\n                    <span></span>\n                    <span></span>\n                    <span></span>\n                </div>\n            </button>\n            <div class=\"collapse navbar-collapse\" id=\"navbarSupportedContent\" mbr-if=\"showItems || showIcons || showButtons\">\n                <ul mbr-menu class=\"navbar-nav nav-dropdown\" mbr-theme-style=\"display-4\" mbr-if=\"showItems\" mbr-class=\"{'nav-right': !showButtons,'navbar-nav-top-padding': isPublish && !showBrand && !showLogo}\"><li class=\"nav-item\"><a class=\"nav-link link text-info text-primary\" href=\"https://offerbeacon.neutral3rd.space\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\" target=\"_blank\">OfferBeacon Suite</a></li><li class=\"nav-item\"><a class=\"nav-link link text-info text-primary\" href=\"https://neutral3rd.space/fast-good-cheap\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">Fast. Good. Cheap.</a></li><li class=\"nav-item\"><a class=\"nav-link link text-info text-primary\" href=\"https://neutral3rd.space/custom-task-prompt\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">From My Wildest Dreams</a></li>\n                    \n                    <li class=\"nav-item\"><a class=\"nav-link link text-info text-primary\" href=\"index.html#dev-about\" data-app-selector=\".nav-link,.dropdown-item\" data-app-placeholder=\"Type Text\">About</a>\n                    </li></ul>\n                <div class=\"icons-menu\" mbr-if=\"showIcons\">\n                    <a class=\"iconfont-wrapper\" href=\"index.html\">\n                        <span mbr-icon class=\"p-2 mbr-iconfont socicon-bluesky socicon\"></span>\n                    </a>\n                    <a class=\"iconfont-wrapper\" href=\"https://mobiri.se\" target=\"_blank\" mbr-if=\"iconsAmount > 1\">\n                        <span mbr-icon class=\"p-2 mbr-iconfont socicon-twitter socicon\"></span>\n                    </a>\n                    <a class=\"iconfont-wrapper\" href=\"https://mobiri.se\" target=\"_blank\" mbr-if=\"iconsAmount > 2\">\n                        <span mbr-icon class=\"p-2 mbr-iconfont socicon-instagram socicon\"></span>\n                    </a>\n                    <a class=\"iconfont-wrapper\" href=\"https://mobiri.se\" target=\"_blank\" mbr-if=\"iconsAmount > 3\">\n                        <span mbr-icon class=\"p-2 mbr-iconfont socicon-linkedin socicon\"></span>\n                    </a>\n                </div>\n                <div mbr-if=\"showButtons\" mbr-buttons mbr-theme-style=\"display-4\" class=\"navbar-buttons mbr-section-btn\"><a class=\"btn btn-secondary\" href=\"https://studioguide.neutral3rd.space/chat?token=cf7573456c87d54489c7ba5f0a2e93bf&name=Samir%20%7C%20Neutral3rd%20Emerging%20Tech%20Development%20Studio&accent=%23c75423&greet=Hey!%20Welcome%20to%20Neutral3rd.%20I%27m%20Samir%2C%20Neutral3rd%27s%20AI%20studio%20guide.%20I%20can%20help%20you%20explore%20the%20OfferBeacon%20Suite%2C%20learn%20about%20this%20development%20studio%20in%20general%2C%20or%20find%20the%20right%20next%20step.%20What%20brings%20you%20here%20today%3F&face=https%3A%2F%2Fcuevueapp.com%2Fassets%2Ffaces%2Fstandard%2F62227bb3-2f6e-4220-b3c9-2c02b2fdb349.jpg&page=https%3A%2F%2Fstudioguide.neutral3rd.space%2Fneutral3rd-emerging-technologies%2Fsamir-from-neutral3rd-emerging&mode=desktop&lang=en\" data-app-placeholder=\"Type Text\" target=\"_blank\">Start a Conversation</a></div>\n            </div>\n        </div>\n    </nav>\n</section>",
+          "_cid": "vCS8FJv5Xm",
+          "_anchor": "menu01-6h",
+          "_protectedParams": [],
+          "_global": true,
+          "_once": "menu",
+          "_params": {}
+        },
+        {
+          "_customTemplate": true,
+          "_afterNavbarItem": false,
+          "_customHTML": "<section class=\"n3-oa\" aria-label=\"OrchestrAI pre-launch\">\n<div class=\"n3-oa-wrap\">\n<div class=\"n3-oa-top\"><div><div class=\"n3-oa-brand\">Neutral<span>3rd</span></div><div class=\"n3-oa-small\">EMERGING TECHNOLOGIES<br>DEVELOPMENT STUDIO</div></div><div class=\"n3-oa-status\">● IN DEVELOPMENT</div></div>\n<div class=\"n3-oa-hero\">\n<div><div class=\"n3-oa-kicker\">PROJECT / ORCHESTRAI</div><h1>Orchestr<span>AI</span></h1><div class=\"n3-oa-tag\">Intelligence. Integration. Orchestration.</div><p>A new approach to how independent professionals and small businesses work, connect, and grow.</p><p>Currently being engineered at Neutral3rd.</p><div class=\"n3-oa-kicker n3-oa-progress\">01 / DEVELOPMENT IN PROGRESS</div><a class=\"n3-oa-cta\" href=\"#n3-oa-registration\">EXPLORE EARLY ACCESS ↓</a></div>\n<svg class=\"n3-oa-art\" viewBox=\"0 0 420 420\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">\n<g fill=\"none\" stroke=\"#65717a\" stroke-width=\".6\" opacity=\".6\"><circle cx=\"210\" cy=\"210\" r=\"174\"></circle><circle cx=\"210\" cy=\"210\" r=\"145\"></circle><circle cx=\"210\" cy=\"210\" r=\"110\"></circle><circle cx=\"210\" cy=\"210\" r=\"65\"></circle><path d=\"M10 210H410M210 10V410M60 60L360 360M360 60L60 360\"></path><rect x=\"65\" y=\"65\" width=\"290\" height=\"290\"></rect><rect x=\"107\" y=\"107\" width=\"206\" height=\"206\" transform=\"rotate(45 210 210)\"></rect></g>\n<g fill=\"none\" stroke=\"#c75423\" stroke-width=\"1.2\"><path d=\"M210 36A174 174 0 0 1 384 210M210 384A174 174 0 0 1 36 210\"></path><path d=\"M210 65A145 145 0 1 1 65 210A110 110 0 1 1 175 320A75 75 0 1 1 250 245A40 40 0 1 1 210 205\"></path><ellipse cx=\"210\" cy=\"210\" rx=\"174\" ry=\"72\" transform=\"rotate(45 210 210)\"></ellipse><ellipse cx=\"210\" cy=\"210\" rx=\"174\" ry=\"72\" transform=\"rotate(-45 210 210)\"></ellipse><path d=\"M210 100L305 265H115Z\"></path></g>\n<g fill=\"#111417\" stroke=\"#df835b\"><circle cx=\"210\" cy=\"65\" r=\"5\"></circle><circle cx=\"355\" cy=\"210\" r=\"5\"></circle><circle cx=\"210\" cy=\"355\" r=\"5\"></circle><circle cx=\"65\" cy=\"210\" r=\"5\"></circle><circle cx=\"305\" cy=\"265\" r=\"4\"></circle><circle cx=\"115\" cy=\"265\" r=\"4\"></circle><circle cx=\"210\" cy=\"100\" r=\"4\"></circle><circle cx=\"210\" cy=\"210\" r=\"34\"></circle></g>\n<text x=\"210\" y=\"217\" text-anchor=\"middle\" fill=\"#f7f6f2\" font-family=\"Arial\" font-size=\"23\" font-weight=\"bold\">AI</text><g fill=\"#a8a9aa\" font-family=\"monospace\" font-size=\"9\"><text x=\"12\" y=\"24\">FIG. 01</text><text x=\"300\" y=\"24\">SYSTEM STUDY</text><text x=\"12\" y=\"404\">N3 / ORCHESTRAI</text><text x=\"324\" y=\"404\">REF. 001</text></g></svg>\n</div>\n<div class=\"n3-oa-pillars\"><div><div class=\"n3-oa-kicker\">01 / INTELLIGENCE</div><strong>Work smarter.</strong></div><div><div class=\"n3-oa-kicker\">02 / INTEGRATION</div><strong>Work connected.</strong></div><div><div class=\"n3-oa-kicker\">03 / ORCHESTRATION</div><strong>Work in sync.</strong></div></div>\n<div class=\"n3-oa-section\"><div class=\"n3-oa-kicker\">02 / TARGET INDUSTRIES</div><h2>Built for the<br>Independently <span>Driven.</span></h2><p>OrchestrAI is being developed for independent professionals and service-based businesses who want to spend less time managing their business and more time doing what they do best.</p>\n<div class=\"n3-oa-industries\">\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M16 2L19 12L29 16L19 20L16 30L12 20L2 16L12 12Z M26 2V10M22 6H30\"></path></svg><strong>Estheticians</strong><div class=\"n3-oa-small\">01 / SKIN</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><circle cx=\"7\" cy=\"24\" r=\"5\"></circle><circle cx=\"25\" cy=\"24\" r=\"5\"></circle><path d=\"M10 20L26 3M22 20L6 3\"></path></svg><strong>Barbers</strong><div class=\"n3-oa-small\">02 / GROOMING</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"10\" y=\"3\" width=\"12\" height=\"17\" rx=\"6\"></rect><path d=\"M10 13V26Q16 33 22 26V13M13 7V11\"></path></svg><strong>Nail Technicians</strong><div class=\"n3-oa-small\">03 / NAILS</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M5 3C28 3 28 15 10 18S5 29 25 29M10 3C32 8 25 20 12 22S12 29 27 25\"></path></svg><strong>Hair Stylists</strong><div class=\"n3-oa-small\">04 / HAIR</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M2 17Q16 3 30 17Q16 29 2 17ZM7 12L3 6M16 9V2M25 12L29 6\"></path><circle cx=\"16\" cy=\"17\" r=\"4\"></circle></svg><strong>Lash &amp; Brow Artists</strong><div class=\"n3-oa-small\">05 / BEAUTY</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M16 27C-6 14 7 2 16 12C25 2 38 14 16 27Z M5 18H12L15 13L19 22L22 18H27\"></path></svg><strong>Massage Therapists</strong><div class=\"n3-oa-small\">06 / WELLNESS</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M3 12L6 3H26L29 12M4 12V29H28V12M12 29V19H21V29M3 12Q7 19 11 12Q16 19 21 12Q25 19 29 12\"></path></svg><strong>Salon Suite Owners</strong><div class=\"n3-oa-small\">07 / STUDIO</div></div>\n<div class=\"n3-oa-industry\"><svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><circle cx=\"16\" cy=\"16\" r=\"5\"></circle><circle cx=\"16\" cy=\"16\" r=\"13\" stroke-dasharray=\"3 4\"></circle><path d=\"M16 1V7M16 25V31M1 16H7M25 16H31\"></path></svg><strong>Independent Beauty &amp; Wellness Professionals</strong><div class=\"n3-oa-small\">08 / INDEPENDENT</div></div>\n</div><div class=\"n3-oa-small\">INITIAL INDUSTRY FOCUS / ADDITIONAL INDUSTRIES PLANNED</div></div>\n<div class=\"n3-oa-section\" id=\"n3-oa-registration\"><div class=\"n3-oa-registry\"><div><div class=\"n3-oa-kicker\">03 / EARLY ACCESS REGISTRY</div><h2>Be Part of<br>What's <span>Next.</span></h2><p>Join the OrchestrAI early access list and be among the first to discover a new approach to managing your independent business.</p><div class=\"n3-oa-benefits\"><div><span>01</span> Development updates and announcements</div><div><span>02</span> Industry-specific product demonstrations</div><div><span>03</span> Opportunities to participate in beta testing</div><div><span>04</span> Early access notifications</div></div><div class=\"n3-oa-small\">YOUR BUSINESS. YOUR INDEPENDENCE.<br>A SMARTER WAY FORWARD.</div><svg class=\"n3-oa-reg-art\" viewBox=\"0 0 260 110\" aria-hidden=\"true\"><g stroke=\"#c75423\" stroke-width=\".8\" fill=\"none\" opacity=\".6\"><circle cx=\"130\" cy=\"55\" r=\"43\"></circle><circle cx=\"130\" cy=\"55\" r=\"30\"></circle><path d=\"M10 55H250M130 2V108M87 12L173 98M87 98L173 12\"></path><rect x=\"100\" y=\"25\" width=\"60\" height=\"60\" transform=\"rotate(45 130 55)\"></rect><circle cx=\"45\" cy=\"55\" r=\"5\"></circle><circle cx=\"215\" cy=\"55\" r=\"5\"></circle></g><g fill=\"#a8a9aa\" font-family=\"monospace\" font-size=\"8\"><text x=\"10\" y=\"15\">FIG. 02</text><text x=\"190\" y=\"100\">N3 / REGISTRY</text></g></svg></div>\n<div class=\"n3-oa-form\"><div class=\"n3-oa-kicker\">REGISTRATION / EARLY ACCESS</div>\n<!-- MAIL VELOCITY: Replace ONLY the src value below with your actual hosted form URL. -->\n<div class=\"n3-oa-frame-wrap\"><iframe class=\"n3-oa-frame\" src=\"about:blank\" title=\"OrchestrAI Early Access Registration\" loading=\"lazy\"></iframe>\n<!-- Optional decorative mask. Disabled by default in CSS until position and form usability are verified. -->\n<div class=\"n3-oa-velocity-mask\" aria-hidden=\"true\"></div></div>\n<p class=\"n3-oa-privacy\">No commitment. No purchase required.<br>Unsubscribe at any time.</p></div></div></div>\n<div class=\"n3-oa-footer\"><div class=\"n3-oa-small\">A NEUTRAL3RD DEVELOPMENT INITIATIVE<br>ORCHESTRAI / PRE-LAUNCH EDITION</div><a href=\"https://neutral3rd.space\">Neutral3rd.space ↗</a></div>\n</div></section>",
+          "_customCSS": "/* OrchestrAI | Mobirise Custom HTML block stylesheet */\n.n3-oa {position:relative;overflow:hidden;width:100%;padding:48px 0;background-color:#111417;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:32px 32px;color:#f7f6f2;font-family:Arial,Helvetica,sans-serif;text-align:left;}\n.n3-oa * {box-sizing:border-box;}\n.n3-oa .n3-oa-wrap {width:88%;max-width:1320px;margin:0 auto;}\n.n3-oa .n3-oa-top {display:flex;justify-content:space-between;align-items:center;gap:15px;padding-bottom:24px;border-bottom:1px solid #ffffff24;}\n.n3-oa .n3-oa-brand {font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1.2;}\n.n3-oa .n3-oa-brand span,.n3-oa h1 span {color:#c75423;}\n.n3-oa .n3-oa-small {font:11px/1.7 monospace;letter-spacing:1.5px;color:#a8a9aa;}\n.n3-oa .n3-oa-status {font:11px monospace;letter-spacing:1.5px;border:1px solid #c75423;color:#ee976f;padding:12px 16px;white-space:nowrap;}\n.n3-oa .n3-oa-hero {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:520px;gap:36px;padding:40px 0;}\n.n3-oa .n3-oa-kicker {font:12px/1.6 monospace;letter-spacing:2px;color:#df835b;}\n.n3-oa h1 {font-family:Arial,Helvetica,sans-serif;font-size:clamp(42px,7vw,100px);font-weight:700;letter-spacing:-.055em;line-height:1.05;margin:24px 0 20px;color:#f7f6f2;padding:0;}\n.n3-oa .n3-oa-tag {font-size:clamp(16px,1.8vw,23px);color:#e7e4de;line-height:1.6;margin-bottom:20px;}\n.n3-oa p {font-size:17px;line-height:1.8;color:#b9bec2;max-width:650px;margin:0 0 16px;padding:0;}\n.n3-oa .n3-oa-progress {margin-top:28px;}\n.n3-oa .n3-oa-cta {display:inline-block;border:1px solid #c75423;color:#f7f6f2!important;text-decoration:none!important;font-size:12px;letter-spacing:1.4px;padding:14px 18px;margin-top:16px;}\n.n3-oa .n3-oa-cta:hover {background:#a9431c;}\n.n3-oa a:focus-visible {outline:2px solid #ee976f;outline-offset:4px;}\n.n3-oa .n3-oa-art {display:block;width:100%;max-width:540px;height:auto;margin:auto;}\n.n3-oa .n3-oa-pillars {border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:30px 0;}\n.n3-oa .n3-oa-pillars strong {font-size:19px;display:block;margin-top:10px;color:#f7f6f2;}\n.n3-oa .n3-oa-section {padding:56px 0;border-bottom:1px solid #ffffff24;}\n.n3-oa h2 {font-family:Arial,Helvetica,sans-serif;font-size:clamp(30px,4vw,52px);letter-spacing:-.035em;line-height:1.15;margin:15px 0;font-weight:600;color:#f7f6f2;}\n.n3-oa h2 span {color:#df835b;}\n.n3-oa .n3-oa-industries {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0 18px;}\n.n3-oa .n3-oa-industry {position:relative;min-height:150px;border:1px solid #ffffff25;background:#15191c;padding:20px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:border-color .2s;}\n.n3-oa .n3-oa-industry:hover {border-color:#c75423;}\n.n3-oa .n3-oa-industry:before {content:\"\";position:absolute;left:-1px;top:-1px;width:10px;height:10px;border-left:1px solid #df835b;border-top:1px solid #df835b;}\n.n3-oa .n3-oa-industry svg {width:32px;height:32px;stroke:#df835b;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;}\n.n3-oa .n3-oa-industry strong {font-size:16px;line-height:1.4;font-weight:500;color:#f7f6f2;}\n.n3-oa .n3-oa-registry {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;}\n.n3-oa .n3-oa-benefits {margin:25px 0;}\n.n3-oa .n3-oa-benefits div {display:flex;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #ffffff24;font-size:15px;color:#d4d6d8;}\n.n3-oa .n3-oa-benefits span {color:#df835b;font:12px monospace;}\n.n3-oa .n3-oa-reg-art {display:block;width:100%;max-width:260px;margin-top:25px;}\n.n3-oa .n3-oa-form {position:relative;padding:24px;border:1px solid #ffffff30;background:#15191c;min-width:0;}\n.n3-oa .n3-oa-form:before,.n3-oa .n3-oa-form:after {content:\"\";position:absolute;width:17px;height:17px;pointer-events:none;}\n.n3-oa .n3-oa-form:before {top:-1px;left:-1px;border-top:2px solid #c75423;border-left:2px solid #c75423;}\n.n3-oa .n3-oa-form:after {bottom:-1px;right:-1px;border-bottom:2px solid #c75423;border-right:2px solid #c75423;}\n.n3-oa .n3-oa-frame-wrap {position:relative;margin-top:18px;overflow:hidden;}\n/* Adjust height to fit the actual hosted form and its confirmation state. */\n.n3-oa .n3-oa-frame {display:block;width:100%;height:780px;border:0;background:#15191c;}\n/* OPTIONAL MASK: Change display:none to display:block ONLY after verifying\n   the badge is bottom-right, the mask covers no form controls, and branding\n   removal is permitted. This is a visual overlay, not iframe DOM editing. */\n.n3-oa .n3-oa-velocity-mask {display:none;position:absolute;right:0;bottom:0;width:170px;height:56px;background:#15191c;pointer-events:none;}\n.n3-oa .n3-oa-privacy {font-size:12px;line-height:1.6;margin:12px 0 0;}\n.n3-oa #n3-oa-registration {scroll-margin-top:100px;}\n.n3-oa .n3-oa-footer {padding-top:24px;display:flex;justify-content:space-between;gap:15px;align-items:center;}\n.n3-oa .n3-oa-footer a {color:#ddd!important;text-decoration:none!important;font-size:13px;}\n.n3-oa .n3-oa-footer a:hover {color:#df835b!important;}\n@media(max-width:991px){.n3-oa{padding:36px 0;}.n3-oa .n3-oa-hero{min-height:440px;gap:20px;}.n3-oa p{font-size:15px;}.n3-oa .n3-oa-industries{grid-template-columns:repeat(2,minmax(0,1fr));}.n3-oa .n3-oa-registry{gap:24px;}}\n@media(max-width:767px){.n3-oa .n3-oa-hero,.n3-oa .n3-oa-registry{grid-template-columns:minmax(0,1fr);min-height:auto;}.n3-oa .n3-oa-hero{padding:45px 0 25px;}.n3-oa h1{font-size:clamp(38px,11vw,76px);}.n3-oa .n3-oa-brand{font-size:23px;}.n3-oa .n3-oa-top .n3-oa-small{font-size:8px;letter-spacing:1px;}.n3-oa .n3-oa-status{font-size:9px;padding:9px;letter-spacing:.5px;}.n3-oa .n3-oa-art{max-width:360px;}.n3-oa .n3-oa-pillars{gap:12px;}.n3-oa .n3-oa-pillars strong{font-size:13px;}.n3-oa .n3-oa-pillars .n3-oa-kicker{font-size:9px;letter-spacing:.4px;}.n3-oa .n3-oa-section{padding:36px 0;}.n3-oa .n3-oa-industry{padding:14px 10px;}.n3-oa .n3-oa-industry strong{font-size:14px;}.n3-oa .n3-oa-industry .n3-oa-small{font-size:9px;letter-spacing:.7px;}.n3-oa .n3-oa-form{padding:16px;}.n3-oa .n3-oa-frame{height:900px;}.n3-oa .n3-oa-footer{flex-direction:column;align-items:flex-start;}}",
+          "alias": "code-editor",
+          "_tags": [
+            "Extension"
+          ],
+          "_name": "pro.custom-html",
+          "_sourceTheme": "fabm5",
+          "_anchor": "custom-html-6k",
+          "_PHPplaceholders": [],
+          "_JSplaceholders": []
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "padding-top": "(@paddingTop * 1rem)",
+            "padding-bottom": "(@paddingBottom * 1rem)",
+            "position": "relative",
+            "overflow": "hidden",
+            "& when (@bg-type = 'color')": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = 'image')": {
+              "background-image": "url(@bg-value)",
+              "background-size": "cover",
+              "background-position": "center"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".container-fluid": {
+              "padding-left": "clamp(24px, 5vw, 100px)",
+              "padding-right": "clamp(24px, 5vw, 100px)"
+            },
+            ".n3-footer-main": {
+              "align-items": "flex-start",
+              "row-gap": "30px"
+            },
+            ".content-wrapper": {
+              "max-width": "900px",
+              "margin-bottom": "64px",
+              "@media (max-width: 991px)": {
+                "margin-bottom": "20px"
+              }
+            },
+            ".title-wrapper": {
+              "margin-bottom": "0"
+            },
+            ".title-wrap": {
+              "display": "flex",
+              "align-items": "center",
+              "flex-wrap": "wrap",
+              "gap": "20px"
+            },
+            ".logo-wrapper": {
+              "display": "block",
+              "width": "100%",
+              "max-width": "(@logoWidth * 1px)",
+              "margin-bottom": "8px"
+            },
+            ".logo-wrapper img, .n3-footer-logo": {
+              "display": "block",
+              "width": "100%",
+              "height": "auto",
+              "max-width": "100%",
+              "min-width": "0",
+              "object-fit": "contain",
+              "object-position": "left center",
+              "border-radius": "0"
+            },
+            ".mbr-section-title": {
+              "color": "#f9f6ea",
+              "margin": "0"
+            },
+            ".text-wrapper": {
+              "margin-top": "12px"
+            },
+            ".mbr-text": {
+              "display": "block",
+              "width": "100%",
+              "max-width": "650px",
+              "margin": "0",
+              "color": "#ffffff",
+              "font-size": "0.95rem",
+              "line-height": "1.6",
+              "letter-spacing": "0.02em"
+            },
+            ".desc-wrapper": {
+              "position": "relative",
+              "margin-top": "32px",
+              "padding-top": "28px"
+            },
+            ".desc-wrapper::before": {
+              "content": "''",
+              "position": "absolute",
+              "top": "0",
+              "left": "0",
+              "width": "64px",
+              "height": "3px",
+              "background-color": "#c75423"
+            },
+            ".mbr-section-subtitle": {
+              "color": "#f9f6ea",
+              "margin-bottom": "16px"
+            },
+            ".desc-wrap": {
+              "width": "100%"
+            },
+            ".mbr-desc": {
+              "display": "block",
+              "width": "(@descWidth * 1%)",
+              "max-width": "760px",
+              "margin": "0",
+              "color": "#c6c3bd",
+              "line-height": "1.85",
+              "font-size": "clamp(0.95rem, 1.1vw, 1.08rem)",
+              "letter-spacing": "0.005em"
+            },
+            ".mbr-section-btn": {
+              "margin-top": "28px",
+              "margin-bottom": "0"
+            },
+            ".mbr-section-btn .btn": {
+              "border-color": "#c75423",
+              "color": "#ffffff",
+              "background-color": "#c75423",
+              "border-radius": "3px",
+              "padding": "14px 24px",
+              "transition": "background-color 0.2s ease"
+            },
+            ".mbr-section-btn .btn:hover": {
+              "background-color": "#a8421c",
+              "border-color": "#a8421c",
+              "color": "#ffffff"
+            },
+            ".navigation-wrap": {
+              "width": "100%",
+              "padding-top": "18px"
+            },
+            ".nav-wrapper": {
+              "display": "flex",
+              "justify-content": "flex-end",
+              "align-items": "flex-start",
+              "flex-wrap": "wrap",
+              "gap": "32px 44px",
+              "margin-bottom": "64px",
+              "& when (@reverseContent)": {
+                "justify-content": "flex-start"
+              }
+            },
+            ".nav-wrap": {
+              "min-width": "150px"
+            },
+            ".nav-wrap .list": {
+              "list-style-type": "none",
+              "padding": "0",
+              "margin": "0",
+              "color": "#e4e3dc"
+            },
+            ".nav-wrap .item-wrap": {
+              "position": "relative",
+              "display": "flex",
+              "align-items": "center",
+              "padding": "0 22px 0 20px",
+              "margin-bottom": "20px",
+              "font-size": "0.85rem",
+              "line-height": "1.5",
+              "transition": "color 0.2s ease",
+              "& when (@showArrow)": {
+                "&::after": {
+                  "content": "'→'",
+                  "position": "absolute",
+                  "right": "0",
+                  "top": "0",
+                  "font-size": "18px",
+                  "transform": "rotate(-45deg)"
+                }
+              }
+            },
+            ".nav-wrap .item-wrap:last-child": {
+              "margin-bottom": "0"
+            },
+            ".nav-wrap .item-wrap::before": {
+              "content": "''",
+              "position": "absolute",
+              "left": "0",
+              "top": "0.35em",
+              "width": "9px",
+              "height": "9px",
+              "border": "1px solid @markerColor",
+              "background-color": "transparent",
+              "transition": "background-color 0.2s ease"
+            },
+            ".nav-wrap .item-wrap:hover": {
+              "color": "@markerColor"
+            },
+            ".nav-wrap .item-wrap:hover::before": {
+              "background-color": "@markerColor"
+            },
+            ".nav-wrap a": {
+              "color": "inherit",
+              "text-decoration": "none"
+            },
+            ".nav-wrap a:hover": {
+              "color": "#c75423"
+            },
+            ".mbr-copy": {
+              "padding": "26px 24px",
+              "margin-bottom": "0",
+              "background-color": "@cardBg",
+              "border-top": "1px solid @cardBorder",
+              "border-bottom": "1px solid @cardBorder",
+              "color": "#ffffff",
+              "text-align": "center",
+              "font-size": "0.85rem",
+              "line-height": "1.6"
+            },
+            "@media (max-width: 1199px)": {
+              ".nav-wrapper": {
+                "gap": "26px"
+              },
+              ".nav-wrap": {
+                "min-width": "125px"
+              },
+              ".mbr-desc": {
+                "font-size": "1rem"
+              }
+            },
+            "@media (max-width: 991px)": {
+              ".content-wrapper": {
+                "max-width": "100%"
+              },
+              ".logo-wrapper": {
+                "max-width": "360px"
+              },
+              ".mbr-desc": {
+                "width": "100%",
+                "max-width": "720px"
+              },
+              ".navigation-wrap": {
+                "padding-top": "8px"
+              },
+              ".nav-wrapper": {
+                "justify-content": "flex-start",
+                "gap": "30px 48px",
+                "margin-bottom": "36px"
+              },
+              ".desc-wrapper": {
+                "margin-top": "28px"
+              }
+            },
+            "@media (max-width: 575px)": {
+              ".container-fluid": {
+                "padding-left": "20px",
+                "padding-right": "20px"
+              },
+              ".logo-wrapper": {
+                "max-width": "290px",
+                "margin-bottom": "6px"
+              },
+              ".text-wrapper": {
+                "margin-top": "8px"
+              },
+              ".mbr-text": {
+                "font-size": "0.85rem",
+                "line-height": "1.6"
+              },
+              ".desc-wrapper": {
+                "margin-top": "24px",
+                "padding-top": "24px"
+              },
+              ".desc-wrapper::before": {
+                "width": "48px"
+              },
+              ".mbr-desc": {
+                "width": "100%",
+                "font-size": "0.95rem",
+                "line-height": "1.75"
+              },
+              ".nav-wrapper": {
+                "gap": "24px 18px",
+                "margin-bottom": "30px"
+              },
+              ".nav-wrap": {
+                "min-width": "0",
+                "flex": "1 1 135px"
+              },
+              ".nav-wrap .item-wrap": {
+                "padding-right": "14px",
+                "margin-bottom": "14px",
+                "font-size": "0.78rem",
+                "overflow-wrap": "anywhere"
+              },
+              ".mbr-copy": {
+                "padding": "20px 14px",
+                "font-size": "0.75rem"
+              }
+            },
+            ".mbr-desc, .desc-wrap": {
+              "color": "#ffffff"
+            },
+            ".mbr-text, .text-wrapper": {
+              "color": "#fff"
+            }
+          },
+          "_name": "footer01",
+          "_sourceTheme": "impactm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"footer01 impactm5\" group=\"Footer\" global once=\"footers\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"12\" step=\"1\" value=\"3\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"12\" step=\"1\" value=\"3\">\n        <input type=\"checkbox\" title=\"Reverse\" name=\"reverseContent\">\n\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Logo\" name=\"showLogo\" checked>\n        <input type=\"checkbox\" title=\"Title\" name=\"showTitle\">\n        <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\">\n        <input type=\"checkbox\" title=\"Description\" name=\"showDesc\" checked>\n        <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n        <input type=\"checkbox\" title=\"Navigation\" name=\"showNav\" checked>\n        <input type=\"range\" inline title=\"Navigation Amount\" name=\"listAmount\" min=\"1\" max=\"3\" step=\"1\" value=\"2\" condition=\"showNav\">\n        <input type=\"color\" title=\"Marker Color\" value=\"#c75423\" name=\"markerColor\" condition=\"showNav\">\n        <input type=\"checkbox\" title=\"Arrow\" name=\"showArrow\" condition=\"showNav\">\n        <input type=\"checkbox\" title=\"Copyright\" name=\"showCopy\" checked>\n        <input type=\"color\" title=\"Copyright BG\" value=\"#161617\" name=\"cardBg\" condition=\"showCopy\">\n        <input type=\"color\" title=\"Border Color\" value=\"#353535\" name=\"cardBorder\" condition=\"showCopy\">\n\n        <header>Background</header>\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\">\n            <input type=\"color\" title=\"Color\" value=\"#101012\" selected>\n        </fieldset>\n\n        <header condition=\"bg.type === 'video'\">Fallback Image</header>\n        <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#101012\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.8\" condition=\"overlay && bg.type !== 'color'\">\n\n        <header>Neutral3rd Layout</header>\n        <input type=\"range\" inline title=\"Logo Width\" name=\"logoWidth\" min=\"180\" max=\"520\" step=\"10\" value=\"360\">\n        <input type=\"range\" inline title=\"Description Width %\" name=\"descWidth\" min=\"60\" max=\"100\" step=\"5\" value=\"60\">\n    </mbr-parameters>\n\n    <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type !== 'color'\" opacity=\"{{overlayOpacity}}\" bg-color=\"{{overlayColor}}\"></div>\n\n    <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n\n        <div class=\"row justify-content-center n3-footer-main\" mbr-class=\"{'flex-row-reverse': reverseContent}\">\n\n            <div class=\"col-12 col-lg-7\" mbr-if=\"showLogo || showTitle || showSubtitle || showButtons || showText || showDesc\">\n\n                <div class=\"content-wrapper\">\n\n                    <div class=\"title-wrapper\" mbr-if=\"showLogo || showTitle\">\n                        <div class=\"title-wrap\">\n\n                            <div class=\"logo-wrapper\" mbr-if=\"showLogo\">\n                                <a href=\"https://neutral3rd.space\"><img class=\"n3-footer-logo\" src=\"@PROJECT_PATH@/assets/images/bold20n320geometric20logo-1-512x512.png\" alt=\"Neutral3rd Emerging Tech Development Studio\"></a>\n                            </div>\n\n                           <h2 class=\"mbr-section-title mbr-fonts-style\" data-app-selector=\".mbr-section-title, .title-wrapper, .mbr-section-btn\" mbr-theme-style=\"display-5\" mbr-if=\"showTitle\">\n                                <b>Neutral3rd</b>\n                            </h2>\n\n                        </div>\n                    </div>\n\n                    <!-- <div class=\"text-wrapper\" mbr-if=\"showText\">\n                        <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text, .text-wrapper\">xx</p>\n                    </div> -->\n\n                    <div class=\"desc-wrapper\" mbr-if=\"showSubtitle || showDesc || showButtons\">\n\n                       <!-- <h3 class=\"mbr-section-subtitle mbr-fonts-style\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\" mbr-if=\"showSubtitle\">\n                            <b>ABOUT THE STUDIO</b>\n                        </h3> -->\n\n                        <div class=\"desc-wrap\" mbr-if=\"showDesc\">\n                            <p class=\"mbr-desc mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-desc, .desc-wrap\"><b>Neutral3rd</b> helps small businesses and independent professionals put AI to work within real human work. Led by Renée Leach and supported by an army of customized AI assistants, co-pilots, and agents, this studio brings strategy, development, workflows, and AI-powered media together with a \"human STILL in-the-loop\" to make work more capable without making it more complicated.</p>\n                            <iframe id=\"socialjuice-sm-10643-7668\" src=\"https://embed.socialjuice.io/sm/10643?s=neutral3rd&amp;id=7668&amp;custom=true\" title=\"Testimonial Summary\" allowfullscreen allowtransparency=\"true\" frameborder=\"0\" scrolling=\"no\" width=\"100%\" height=\"60px\"></iframe>\n                        </div>\n\n                        <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n                            <a class=\"btn btn-primary-outline\" href=\"mailto:renee.leach@neutral3rd.space?subject=Business%20Inquiry\">\n                                CONTACT NOW\n                            </a>\n                        </div>\n\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"col-12 col-lg-5\" mbr-if=\"showNav\">\n                <div class=\"navigation-wrap\">\n                    <div class=\"nav-wrapper\">\n\n                        <div class=\"nav-wrap\">\n                            <ul class=\"list mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".list, .item-wrap\" data-multiline mbr-article>\n                                <li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/privacy\" class=\"text-info\">PRIVACY</a></b></li><a href=\"privacy.html\" class=\"text-primary\"><b>\n                                </b></a><li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/terms\" class=\"text-info\">TERMS OF SERVICE</a></b></li><a href=\"https://neutral3rd.space/terms\" class=\"text-primary\">\n                                </a><li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/accessibility\" class=\"text-info\">ACCESSIBILITY</a></b></li><li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/llm-usage\" class=\"text-white\">AI MODEL USAGE DISCLAIMER</a></b></li><li class=\"item-wrap\"><b><a href=\"https://connections.neutral3rd.space/wall\" class=\"text-info\" target=\"_blank\">LEAVE YOUR FEEDBACK</a></b></li>\n                            </ul>\n                            \n                        </div>\n\n                        <div class=\"nav-wrap\" mbr-if=\"listAmount > 1\">\n                            <ul class=\"list mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".list, .item-wrap\" data-multiline mbr-article>\n                                <li class=\"item-wrap\"><b><a href=\"https://perspectives.neutral3rd.space/\" class=\"text-white\" target=\"_blank\">NEUTRAL3RD PERSPECTIVES</a></b></li><li class=\"item-wrap\"><b><a href=\"https://offerbeacon.neutral3rd.space/\" class=\"text-info\" target=\"_blank\">HELP THE RIGHT BUYERS FIND YOU</a></b></li><li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/fast-good-cheap\" class=\"text-white\">FAST. GOOD. CHEAP</a>.</b></li><li class=\"item-wrap\"><b><a href=\"https://neutral3rd.space/custom-task-prompt\" class=\"text-info text-primary\">FROM MY WILDEST DREAMS</a></b></li><a href=\"https://neutral3rd.space\" class=\"text-primary\">\n</a><li class=\"item-wrap\"><b><a href=\"mailto:renee.leach@neutral3rd.space?subject=Business%20Inquiry\" class=\"text-info\">EMAIL RENEE</a></b></li>\n                            </ul>\n                        </div>\n\n                        <div class=\"nav-wrap\" mbr-if=\"listAmount > 2\">\n                            <ul class=\"list mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".list, .item-wrap\" data-multiline mbr-article>\n                                <li class=\"item-wrap\"><b>YOUTUBE</b></li>\n                            </ul>\n                        </div>\n\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"col-12\">\n                <p class=\"mbr-copy mbr-fonts-style card-wrap\" mbr-theme-style=\"display-4\" data-app-selector=\".mbr-copy\" mbr-if=\"showCopy\">© 2026 Neutral3rd Emerging Tech Development Studio. Operated by U.S.-based business entity, Rowdy Independents LLC. All Rights Reserved.</p>\n            </div>\n\n        </div>\n    </div>\n</section>",
+          "_PHPplaceholders": [],
+          "_JSplaceholders": [],
+          "_cid": "vCS8FJNcLp",
+          "_anchor": "footer01-6j",
           "_protectedParams": [],
           "_global": true,
           "_once": "footers",
